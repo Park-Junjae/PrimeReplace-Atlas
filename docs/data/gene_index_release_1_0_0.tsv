@@ -1,4 +1,4 @@
-gene_symbol	MANE_transcript	ClinVar_PL_record_count	public_label_v5	low_record_burden_flag	unit_count	best_single_exon_coverage_fraction	best_adjacent_exon_block_coverage_fraction	best_downstream_CDS_implantation_coverage_fraction	detail_page
+gene_symbol	MANE_transcript	ClinVar_PL_record_count	public_label	low_record_burden_flag	unit_count	best_single_exon_coverage_fraction	best_adjacent_exon_block_coverage_fraction	best_downstream_CDS_implantation_coverage_fraction	detail_page
 A2ML1	ENST00000299698.12	1	Low-record-burden interpretation-limited	true	204	1.000000	1.000000	0.000000	genes/A2ML1.html
 A4GALT	ENST00000642412.2	1	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/A4GALT.html
 AAAS	ENST00000209873.9	103	Compact downstream-CDS record-coverage hypothesis	false	85	0.087379	0.368932	0.932039	genes/AAAS.html
