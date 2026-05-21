@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Cache-Control" content="no-store">
 <title>Start here · PrimeReplace Atlas</title>
 <link rel="stylesheet" href="assets/style.css?v=release-1.0.0">
 </head>
 <body>
-<nav class="topnav"><div class="brand">PrimeReplace Atlas</div><div class="links">
+<nav class="topnav">
+  <div class="brand">PrimeReplace Atlas</div>
+  <div class="links">
     <a href="index.html">Overview</a>
     <a href="start_here.html">Start here</a>
     <a href="gene_search.html">Gene search</a>
@@ -19,19 +19,64 @@
     <a href="citations.html">Citation</a>
     <a href="downloads.html">Downloads</a>
     <a href="glossary.html">Glossary</a>
-  </div></nav>
+  </div>
+</nav>
+
 <main class="container">
-
 <h1>Start here</h1>
-<div class="grid">
-<div class="panel"><h3>1. Search the gene</h3><p>Use the gene search page after a disease gene or research locus has already been identified.</p></div>
-<div class="panel"><h3>2. Read the class label</h3><p>The label summarizes record distribution and payload/context interpretation. It is not a treatment recommendation.</p></div>
-<div class="panel"><h3>3. Check the unit metrics</h3><p>Compare single-exon, adjacent exon-block, and downstream-CDS record coverage.</p></div>
-<div class="panel"><h3>4. Carry forward only as a hypothesis</h3><p>Separate design, boundary, assay, delivery, and validation work is required before any implementation claim.</p></div>
-</div>
 
+<p>
+Use this page as a guided route through PrimeReplace Atlas. Each step links to the relevant browser page.
+</p>
+
+<section class="panel">
+<h2>1. Search a gene</h2>
+<p>Start with a disease gene or research locus that has already been identified.</p>
+<p><a class="button" href="gene_search.html">Open gene search →</a></p>
+<p>Example gene pages: 
+<a href="genes/DMD.html">DMD</a>,
+<a href="genes/F9.html">F9</a>,
+<a href="genes/GLA.html">GLA</a>,
+<a href="genes/CFTR.html">CFTR</a>,
+<a href="genes/BRCA1.html">BRCA1</a>
+</p>
+</section>
+
+<section class="panel">
+<h2>2. Read the architecture label</h2>
+<p>The architecture label summarizes how ClinVar P/LP records are distributed relative to transcript units.</p>
+<p><a class="button" href="architecture_classes.html">Open architecture classes →</a></p>
+</section>
+
+<section class="panel">
+<h2>3. Check transcript-unit coverage</h2>
+<p>Compare single-exon, adjacent exon-block, and boundary-CDS coverage summaries.</p>
+<p><a class="button" href="opportunity_units.html">Open opportunity units →</a></p>
+</section>
+
+<section class="panel">
+<h2>4. Review condition-associated facets</h2>
+<p>Inspect ClinVar condition-associated record groups where condition-level architecture summaries are available.</p>
+<p><a class="button" href="condition_facets.html">Open condition facets →</a></p>
+</section>
+
+<section class="panel">
+<h2>5. Download source tables</h2>
+<p>Use release tables to trace gene-level summaries, condition-associated records, and validation outputs.</p>
+<p><a class="button" href="downloads.html">Open downloads →</a></p>
+</section>
+
+<section class="panel">
+<h2>6. Check methods, limitations, and citation</h2>
+<p>Review the resource stack, scope, and citation before reuse.</p>
+<p>
+<a class="button" href="methods.html">Methods →</a>
+<a class="button" href="limitations.html">Limitations →</a>
+<a class="button" href="citations.html">Citation →</a>
+</p>
+</section>
+
+<p class="note">PrimeReplace Atlas Browser release 1.0.0.</p>
 </main>
-<footer class="footer">PrimeReplace Atlas is a pre-implementation transcript-architecture resource. Record coverage is not patient coverage.</footer>
-<script src="assets/browser.js?v=release-1.0.0"></script>
 </body>
 </html>
