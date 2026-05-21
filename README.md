@@ -86,7 +86,7 @@ Primary public-facing groups include:
 - **Low-record-burden interpretation-limited**: genes retained in the atlas but not overinterpreted because record support is sparse.
 - **Local compact architecture**: pathogenic records concentrate in a single exon or adjacent exon block.
 - **Boundary-driven CDS coverage architecture**: records downstream of a transcript boundary can be grouped by a coding-payload hypothesis; this is a burden-aware architecture descriptor, not a functional-rescue claim.
-- **Donor-burden stress**: high theoretical record coverage may require large or context-burdened payloads.
+- **Donor/payload-burden caveat**: high theoretical record coverage may require large or context-burdened payloads.
 - **Tumor-predisposition control context**: high-burden tumor-predisposition genes retained as control/caution contexts.
 - **Mechanism-complex limitation**: repeat, noncoding, splice, isoform, or mechanism-specific biology limits transcript-unit interpretation.
 
@@ -124,7 +124,7 @@ The current release includes:
 | Architecture-interpretable genes | 2,279 |
 | High-support condition-associated record groups | 3,389 |
 | High-support condition groups with recovered unit coverage | 1,278 |
-| Condition-unit coverage rows in the recovered coverage-recovered condition subset | 160,125 |
+| Condition-unit coverage rows | 160,125 |
 
 ---
 
@@ -137,7 +137,10 @@ The current release includes:
 - **Opportunity units:** `opportunity_units.html`
 - **Architecture classes:** `architecture_classes.html`
 - **Condition facets:** `condition_facets.html`
+- **Methods:** `methods.html`
 - **Glossary:** `glossary.html`
+- **Limitations:** `limitations.html`
+- **Citation:** `citations.html`
 - **Downloads:** `downloads.html`
 
 ---
@@ -156,7 +159,7 @@ The browser provides source tables and validation-linked summaries, including:
 - `gene_condition_unit_coverage_recovered_v1.tsv`
 - `condition_architecture_class_summary_recovered_v1.tsv`
 - `condition_layer_recovered_readiness_v1.tsv`
-- `figure4_condition_example_candidates_traceable_v1.tsv`
+- `condition_facet_representative_examples_v1.tsv`
 
 Large archival payloads, validation manifests, checksums, and release bundles are available through the Zenodo archive.
 

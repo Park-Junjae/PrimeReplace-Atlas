@@ -1,4 +1,4 @@
-gene_symbol	MANE_transcript	ClinVar_PL_record_count	public_label	low_record_burden_flag	unit_count	best_single_exon_coverage_fraction	best_adjacent_exon_block_coverage_fraction	best_downstream_CDS_implantation_coverage_fraction	detail_page
+gene_symbol	MANE_transcript	ClinVar_PL_record_count	architecture_label	low_record_burden_flag	unit_count	best_single_exon_coverage_fraction	best_adjacent_exon_block_coverage_fraction	best_boundary_CDS_coverage_fraction	detail_page
 A2ML1	ENST00000299698.12	1	Low-record-burden interpretation-limited	true	204	1.000000	1.000000	0.000000	genes/A2ML1.html
 A4GALT	ENST00000642412.2	1	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/A4GALT.html
 AAAS	ENST00000209873.9	103	Compact downstream-CDS record-coverage hypothesis	false	85	0.087379	0.368932	0.932039	genes/AAAS.html
@@ -8,12 +8,12 @@ AARS1	ENST00000261772.13	83	Compact downstream-CDS record-coverage hypothesis	fa
 AARS2	ENST00000244571.5	71	Compact downstream-CDS record-coverage hypothesis	false	121	0.098592	0.366197	0.901408	genes/AARS2.html
 AASS	ENST00000417368.7	20	Compact downstream-CDS record-coverage hypothesis	false	133	0.100000	0.400000	1.000000	genes/AASS.html
 ABAT	ENST00000268251.13	39	Compact downstream-CDS record-coverage hypothesis	false	85	0.153846	0.461538	1.000000	genes/ABAT.html
-ABCA1	ENST00000374736.8	76	Large-payload / donor-burden stress	false	289	0.144737	0.263158	1.000000	genes/ABCA1.html
-ABCA12	ENST00000272895.12	206	Large-payload / donor-burden stress	false	307	0.048544	0.140777	0.995146	genes/ABCA12.html
+ABCA1	ENST00000374736.8	76	Large-payload / donor/payload-burden caveat	false	289	0.144737	0.263158	1.000000	genes/ABCA1.html
+ABCA12	ENST00000272895.12	206	Large-payload / donor/payload-burden caveat	false	307	0.048544	0.140777	0.995146	genes/ABCA12.html
 ABCA13	ENST00000435803.6	4	Low-record-burden interpretation-limited	true	361	0.500000	0.500000	1.000000	genes/ABCA13.html
 ABCA2	ENST00000341511.11	14	Low-record-burden interpretation-limited	true	283	0.214286	0.357143	1.000000	genes/ABCA2.html
 ABCA3	ENST00000301732.10	135	Downstream-CDS high-coverage with context burden	false	187	0.081481	0.237037	1.000000	genes/ABCA3.html
-ABCA4	ENST00000370225.4	1464	Large-payload / donor-burden stress	false	289	0.043716	0.148907	0.987022	genes/ABCA4.html
+ABCA4	ENST00000370225.4	1464	Large-payload / donor/payload-burden caveat	false	289	0.043716	0.148907	0.987022	genes/ABCA4.html
 ABCA5	ENST00000392676.8	5	Low-record-burden interpretation-limited	true	223	0.200000	0.400000	1.000000	genes/ABCA5.html
 ABCA7	ENST00000263094.11	18	Low-record-burden interpretation-limited	true	271	0.222222	0.277778	1.000000	genes/ABCA7.html
 ABCA8	ENST00000586539.6	1	Low-record-burden interpretation-limited	true	229	1.000000	1.000000	1.000000	genes/ABCA8.html
@@ -120,7 +120,7 @@ ADGRG1	ENST00000562631.7	126	Compact downstream-CDS record-coverage hypothesis	f
 ADGRG2	ENST00000379869.8	11	Low-record-burden interpretation-limited	true	163	0.272727	0.454545	1.000000	genes/ADGRG2.html
 ADGRG6	ENST00000367609.8	8	Low-record-burden interpretation-limited	true	139	0.375000	0.500000	1.000000	genes/ADGRG6.html
 ADGRL1	ENST00000361434.8	28	Compact downstream-CDS record-coverage hypothesis	false	127	0.178571	0.500000	1.000000	genes/ADGRL1.html
-ADGRV1	ENST00000405460.9	650	Large-payload / donor-burden stress	false	529	0.041538	0.098462	0.998462	genes/ADGRV1.html
+ADGRV1	ENST00000405460.9	650	Large-payload / donor/payload-burden caveat	false	529	0.041538	0.098462	0.998462	genes/ADGRV1.html
 ADH5	ENST00000296412.14	4	Low-record-burden interpretation-limited	true	43	0.250000	0.750000	1.000000	genes/ADH5.html
 ADIPOQ	ENST00000320741.7	2	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/ADIPOQ.html
 ADIPOR1	ENST00000340990.10	1	Low-record-burden interpretation-limited	true	37	1.000000	1.000000	1.000000	genes/ADIPOR1.html
@@ -537,7 +537,7 @@ BLNK	ENST00000224337.10	15	Low-record-burden interpretation-limited	true	91	0.20
 BLOC1S3	ENST00000433642.3	5	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/BLOC1S3.html
 BLOC1S5	ENST00000397457.7	5	Low-record-burden interpretation-limited	true	19	0.400000	1.000000	0.600000	genes/BLOC1S5.html
 BLOC1S6	ENST00000220531.9	27	Compact downstream-CDS record-coverage hypothesis	false	19	0.370370	1.000000	0.888889	genes/BLOC1S6.html
-BLTP1	ENST00000679879.1	53	Large-payload / donor-burden stress	false	517	0.094340	0.188679	1.000000	genes/BLTP1.html
+BLTP1	ENST00000679879.1	53	Large-payload / donor/payload-burden caveat	false	517	0.094340	0.188679	1.000000	genes/BLTP1.html
 BLVRA	ENST00000265523.9	3	Low-record-burden interpretation-limited	true	37	0.666667	1.000000	1.000000	genes/BLVRA.html
 BMP1	ENST00000306385.10	48	Compact downstream-CDS record-coverage hypothesis	false	109	0.104167	0.333333	0.895833	genes/BMP1.html
 BMP15	ENST00000252677.4	11	Low-record-burden interpretation-limited	true	4	0.727273	1.000000	0.727273	genes/BMP15.html
@@ -791,7 +791,7 @@ CDCA7L	ENST00000406877.8	41	Compact downstream-CDS record-coverage hypothesis	fa
 CDH1	ENST00000261769.10	622	Tumor-predisposition control/caution	false	85	0.106109	0.371383	0.971061	genes/CDH1.html
 CDH11	ENST00000268603.9	14	Low-record-burden interpretation-limited	true	67	0.285714	0.785714	1.000000	genes/CDH11.html
 CDH2	ENST00000269141.8	24	Compact downstream-CDS record-coverage hypothesis	false	85	0.291667	0.625000	1.000000	genes/CDH2.html
-CDH23	ENST00000224721.12	725	Large-payload / donor-burden stress	false	409	0.071724	0.153103	1.000000	genes/CDH23.html
+CDH23	ENST00000224721.12	725	Large-payload / donor/payload-burden caveat	false	409	0.071724	0.153103	1.000000	genes/CDH23.html
 CDH3	ENST00000264012.9	55	Compact downstream-CDS record-coverage hypothesis	false	85	0.127273	0.436364	0.981818	genes/CDH3.html
 CDH4	ENST00000614565.5	1	Low-record-burden interpretation-limited	true	85	1.000000	1.000000	1.000000	genes/CDH4.html
 CDHR1	ENST00000623527.4	100	Compact downstream-CDS record-coverage hypothesis	false	91	0.100000	0.400000	0.960000	genes/CDHR1.html
@@ -846,7 +846,7 @@ CEP152	ENST00000380950.7	142	Downstream-CDS high-coverage with context burden	fa
 CEP164	ENST00000278935.8	136	Compact downstream-CDS record-coverage hypothesis	false	187	0.080882	0.235294	1.000000	genes/CEP164.html
 CEP19	ENST00000409690.5	1	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/CEP19.html
 CEP250	ENST00000397527.6	102	Downstream-CDS high-coverage with context burden	false	199	0.352941	0.460784	1.000000	genes/CEP250.html
-CEP290	ENST00000552810.6	949	Large-payload / donor-burden stress	false	313	0.055848	0.150685	1.000000	genes/CEP290.html
+CEP290	ENST00000552810.6	949	Large-payload / donor/payload-burden caveat	false	313	0.055848	0.150685	1.000000	genes/CEP290.html
 CEP295	ENST00000325212.11	5	Low-record-burden interpretation-limited	true	169	0.400000	0.800000	1.000000	genes/CEP295.html
 CEP41	ENST00000223208.10	22	Compact downstream-CDS record-coverage hypothesis	false	55	0.181818	0.590909	0.954545	genes/CEP41.html
 CEP55	ENST00000371485.8	12	Low-record-burden interpretation-limited	true	43	0.250000	0.666667	1.000000	genes/CEP55.html
@@ -1037,31 +1037,31 @@ COG6	ENST00000455146.8	34	Compact downstream-CDS record-coverage hypothesis	fals
 COG7	ENST00000307149.10	28	Compact downstream-CDS record-coverage hypothesis	false	91	0.142857	0.428571	0.892857	genes/COG7.html
 COG8	ENST00000306875.10	17	Low-record-burden interpretation-limited	true	24	0.352941	1.000000	0.941176	genes/COG8.html
 COL10A1	ENST00000651968.1	78	Compact downstream-CDS record-coverage hypothesis	false	8	0.948718	1.000000	1.000000	genes/COL10A1.html
-COL11A1	ENST00000370096.9	248	Large-payload / donor-burden stress	false	391	0.036290	0.125000	1.000000	genes/COL11A1.html
-COL11A2	ENST00000341947.7	197	Large-payload / donor-burden stress	false	385	0.040609	0.167513	0.989848	genes/COL11A2.html
-COL12A1	ENST00000322507.13	132	Large-payload / donor-burden stress	false	385	0.098485	0.219697	1.000000	genes/COL12A1.html
+COL11A1	ENST00000370096.9	248	Large-payload / donor/payload-burden caveat	false	391	0.036290	0.125000	1.000000	genes/COL11A1.html
+COL11A2	ENST00000341947.7	197	Large-payload / donor/payload-burden caveat	false	385	0.040609	0.167513	0.989848	genes/COL11A2.html
+COL12A1	ENST00000322507.13	132	Large-payload / donor/payload-burden caveat	false	385	0.098485	0.219697	1.000000	genes/COL12A1.html
 COL13A1	ENST00000645393.2	44	Compact downstream-CDS record-coverage hypothesis	false	234	0.090909	0.204545	0.931818	genes/COL13A1.html
-COL17A1	ENST00000648076.2	180	Large-payload / donor-burden stress	false	325	0.127778	0.244444	1.000000	genes/COL17A1.html
+COL17A1	ENST00000648076.2	180	Large-payload / donor/payload-burden caveat	false	325	0.127778	0.244444	1.000000	genes/COL17A1.html
 COL18A1	ENST00000651438.1	214	Compact downstream-CDS record-coverage hypothesis	false	241	0.088785	0.261682	0.995327	genes/COL18A1.html
-COL1A1	ENST00000225964.10	1430	Large-payload / donor-burden stress	false	295	0.042657	0.146154	0.985315	genes/COL1A1.html
-COL1A2	ENST00000297268.11	722	Large-payload / donor-burden stress	false	301	0.042936	0.149584	1.000000	genes/COL1A2.html
+COL1A1	ENST00000225964.10	1430	Large-payload / donor/payload-burden caveat	false	295	0.042657	0.146154	0.985315	genes/COL1A1.html
+COL1A2	ENST00000297268.11	722	Large-payload / donor/payload-burden caveat	false	301	0.042936	0.149584	1.000000	genes/COL1A2.html
 COL25A1	ENST00000399132.6	9	Low-record-burden interpretation-limited	true	216	0.222222	0.222222	1.000000	genes/COL25A1.html
-COL27A1	ENST00000356083.8	158	Large-payload / donor-burden stress	false	355	0.164557	0.234177	0.993671	genes/COL27A1.html
-COL2A1	ENST00000380518.8	1101	Large-payload / donor-burden stress	false	313	0.042688	0.151680	0.994550	genes/COL2A1.html
-COL3A1	ENST00000304636.9	937	Large-payload / donor-burden stress	false	295	0.048026	0.148346	0.997866	genes/COL3A1.html
-COL4A1	ENST00000375820.10	396	Large-payload / donor-burden stress	false	301	0.053030	0.196970	0.989899	genes/COL4A1.html
+COL27A1	ENST00000356083.8	158	Large-payload / donor/payload-burden caveat	false	355	0.164557	0.234177	0.993671	genes/COL27A1.html
+COL2A1	ENST00000380518.8	1101	Large-payload / donor/payload-burden caveat	false	313	0.042688	0.151680	0.994550	genes/COL2A1.html
+COL3A1	ENST00000304636.9	937	Large-payload / donor/payload-burden caveat	false	295	0.048026	0.148346	0.997866	genes/COL3A1.html
+COL4A1	ENST00000375820.10	396	Large-payload / donor/payload-burden caveat	false	301	0.053030	0.196970	0.989899	genes/COL4A1.html
 COL4A2	ENST00000360467.7	84	Compact downstream-CDS record-coverage hypothesis	false	277	0.071429	0.190476	1.000000	genes/COL4A2.html
-COL4A3	ENST00000396578.8	855	Large-payload / donor-burden stress	false	301	0.039766	0.136842	0.988304	genes/COL4A3.html
+COL4A3	ENST00000396578.8	855	Large-payload / donor/payload-burden caveat	false	301	0.039766	0.136842	0.988304	genes/COL4A3.html
 COL4A4	ENST00000396625.5	860	Downstream-CDS high-coverage with context burden	false	277	0.048837	0.160465	0.998837	genes/COL4A4.html
-COL4A5	ENST00000328300.11	1369	Large-payload / donor-burden stress	false	307	0.041636	0.138787	0.991234	genes/COL4A5.html
+COL4A5	ENST00000328300.11	1369	Large-payload / donor/payload-burden caveat	false	307	0.041636	0.138787	0.991234	genes/COL4A5.html
 COL4A6	ENST00000334504.12	4	Low-record-burden interpretation-limited	true	259	0.250000	0.250000	1.000000	genes/COL4A6.html
-COL5A1	ENST00000371817.8	361	Large-payload / donor-burden stress	false	385	0.055402	0.149584	0.975069	genes/COL5A1.html
-COL5A2	ENST00000374866.9	62	Large-payload / donor-burden stress	false	313	0.080645	0.161290	1.000000	genes/COL5A2.html
+COL5A1	ENST00000371817.8	361	Large-payload / donor/payload-burden caveat	false	385	0.055402	0.149584	0.975069	genes/COL5A1.html
+COL5A2	ENST00000374866.9	62	Large-payload / donor/payload-burden caveat	false	313	0.080645	0.161290	1.000000	genes/COL5A2.html
 COL6A1	ENST00000361866.8	194	Compact downstream-CDS record-coverage hypothesis	false	199	0.123711	0.402062	0.979381	genes/COL6A1.html
 COL6A2	ENST00000300527.9	262	Compact downstream-CDS record-coverage hypothesis	false	157	0.114504	0.320611	1.000000	genes/COL6A2.html
 COL6A3	ENST00000295550.9	205	Downstream-CDS high-coverage with context burden	false	253	0.078049	0.297561	1.000000	genes/COL6A3.html
 COL6A6	ENST00000358511.11	1	Low-record-burden interpretation-limited	true	211	1.000000	1.000000	1.000000	genes/COL6A6.html
-COL7A1	ENST00000681320.1	1079	Large-payload / donor-burden stress	false	703	0.051900	0.110287	0.998146	genes/COL7A1.html
+COL7A1	ENST00000681320.1	1079	Large-payload / donor/payload-burden caveat	false	703	0.051900	0.110287	0.998146	genes/COL7A1.html
 COL8A2	ENST00000397799.2	3	Low-record-burden interpretation-limited	true	13	1.000000	1.000000	1.000000	genes/COL8A2.html
 COL9A1	ENST00000357250.11	100	Compact downstream-CDS record-coverage hypothesis	false	217	0.100000	0.280000	0.990000	genes/COL9A1.html
 COL9A2	ENST00000372748.8	60	Compact downstream-CDS record-coverage hypothesis	false	181	0.116667	0.250000	1.000000	genes/COL9A2.html
@@ -1106,7 +1106,7 @@ CPA6	ENST00000297770.10	4	Low-record-burden interpretation-limited	true	55	0.500
 CPAMD8	ENST00000443236.7	27	Downstream-CDS high-coverage with context burden	false	241	0.148148	0.370370	0.962963	genes/CPAMD8.html
 CPAP	ENST00000381884.9	80	Compact downstream-CDS record-coverage hypothesis	false	91	0.325000	0.487500	1.000000	genes/CPAP.html
 CPE	ENST00000402744.9	8	Low-record-burden interpretation-limited	true	43	0.250000	0.625000	0.750000	genes/CPE.html
-CPLANE1	ENST00000651892.2	343	Large-payload / donor-burden stress	false	307	0.069971	0.163265	1.000000	genes/CPLANE1.html
+CPLANE1	ENST00000651892.2	343	Large-payload / donor/payload-burden caveat	false	307	0.069971	0.163265	1.000000	genes/CPLANE1.html
 CPLX1	ENST00000304062.11	3	Low-record-burden interpretation-limited	true	13	0.666667	1.000000	1.000000	genes/CPLX1.html
 CPN1	ENST00000370418.8	2	Low-record-burden interpretation-limited	true	43	0.500000	1.000000	0.500000	genes/CPN1.html
 CPNE1	ENST00000397443.7	2	Low-record-burden interpretation-limited	true	85	0.000000	0.000000	1.000000	genes/CPNE1.html
@@ -1192,7 +1192,7 @@ CTSD	ENST00000236671.7	52	Compact downstream-CDS record-coverage hypothesis	fals
 CTSF	ENST00000310325.10	37	Compact downstream-CDS record-coverage hypothesis	false	67	0.135135	0.459459	0.918919	genes/CTSF.html
 CTSK	ENST00000271651.8	133	Compact downstream-CDS record-coverage hypothesis	false	37	0.248120	0.796992	1.000000	genes/CTSK.html
 CTU2	ENST00000453996.7	8	Low-record-burden interpretation-limited	true	79	0.125000	0.500000	1.000000	genes/CTU2.html
-CUBN	ENST00000377833.10	206	Large-payload / donor-burden stress	false	391	0.058252	0.126214	1.000000	genes/CUBN.html
+CUBN	ENST00000377833.10	206	Large-payload / donor/payload-burden caveat	false	391	0.058252	0.126214	1.000000	genes/CUBN.html
 CUL2	ENST00000374749.8	1	Low-record-burden interpretation-limited	true	115	1.000000	1.000000	1.000000	genes/CUL2.html
 CUL3	ENST00000264414.9	105	Compact downstream-CDS record-coverage hypothesis	false	85	0.238095	0.533333	1.000000	genes/CUL3.html
 CUL4B	ENST00000371322.11	61	Compact downstream-CDS record-coverage hypothesis	false	109	0.114754	0.295082	0.934426	genes/CUL4B.html
@@ -1356,7 +1356,7 @@ DMAC2L	ENST00000557421.7	2	Low-record-burden interpretation-limited	true	25	0.00
 DMAP1	ENST00000372289.7	1	Low-record-burden interpretation-limited	true	49	1.000000	1.000000	1.000000	genes/DMAP1.html
 DMBX1	ENST00000360032.4	1	Low-record-burden interpretation-limited	true	25	1.000000	1.000000	1.000000	genes/DMBX1.html
 DMC1	ENST00000216024.7	5	Low-record-burden interpretation-limited	true	73	0.200000	0.600000	1.000000	genes/DMC1.html
-DMD	ENST00000357033.9	2119	Large-payload / donor-burden stress	false	463	0.026899	0.094384	0.996697	genes/DMD.html
+DMD	ENST00000357033.9	2119	Large-payload / donor/payload-burden caveat	false	463	0.026899	0.094384	0.996697	genes/DMD.html
 DMGDH	ENST00000255189.8	2	Low-record-burden interpretation-limited	true	85	0.500000	1.000000	1.000000	genes/DMGDH.html
 DMP1	ENST00000339673.11	18	Low-record-burden interpretation-limited	true	25	0.555556	1.000000	1.000000	genes/DMP1.html
 DMPK	ENST00000291270.9	174	Compact downstream-CDS record-coverage hypothesis	false	79	0.994253	0.994253	1.000000	genes/DMPK.html
@@ -1373,19 +1373,19 @@ DNAAF3	ENST00000524407.7	53	Compact downstream-CDS record-coverage hypothesis	fa
 DNAAF4	ENST00000321149.7	40	Compact downstream-CDS record-coverage hypothesis	false	49	0.300000	0.700000	1.000000	genes/DNAAF4.html
 DNAAF5	ENST00000297440.11	50	Compact local exon/block record cluster	false	67	0.280000	0.560000	0.740000	genes/DNAAF5.html
 DNAAF6	ENST00000372453.8	12	Low-record-burden interpretation-limited	true	31	0.416667	0.916667	1.000000	genes/DNAAF6.html
-DNAH1	ENST00000420323.7	139	Large-payload / donor-burden stress	false	457	0.043165	0.122302	1.000000	genes/DNAH1.html
+DNAH1	ENST00000420323.7	139	Large-payload / donor/payload-burden caveat	false	457	0.043165	0.122302	1.000000	genes/DNAH1.html
 DNAH10	ENST00000673944.1	6	Low-record-burden interpretation-limited	true	463	0.333333	0.500000	1.000000	genes/DNAH10.html
-DNAH11	ENST00000409508.8	574	Large-payload / donor-burden stress	false	481	0.071429	0.130662	0.975610	genes/DNAH11.html
+DNAH11	ENST00000409508.8	574	Large-payload / donor/payload-burden caveat	false	481	0.071429	0.130662	0.975610	genes/DNAH11.html
 DNAH12	ENST00000495027.6	2	Low-record-burden interpretation-limited	true	433	0.500000	0.500000	1.000000	genes/DNAH12.html
 DNAH14	ENST00000682510.1	2	Low-record-burden interpretation-limited	true	505	0.500000	0.500000	1.000000	genes/DNAH14.html
-DNAH17	ENST00000389840.7	23	Large-payload / donor-burden stress	false	475	0.086957	0.173913	1.000000	genes/DNAH17.html
+DNAH17	ENST00000389840.7	23	Large-payload / donor/payload-burden caveat	false	475	0.086957	0.173913	1.000000	genes/DNAH17.html
 DNAH2	ENST00000572933.6	7	Low-record-burden interpretation-limited	true	505	0.428571	0.428571	1.000000	genes/DNAH2.html
 DNAH3	ENST00000698260.1	4	Low-record-burden interpretation-limited	true	361	0.500000	0.500000	1.000000	genes/DNAH3.html
-DNAH5	ENST00000265104.5	1093	Large-payload / donor-burden stress	false	463	0.022873	0.096066	0.998170	genes/DNAH5.html
+DNAH5	ENST00000265104.5	1093	Large-payload / donor/payload-burden caveat	false	463	0.022873	0.096066	0.998170	genes/DNAH5.html
 DNAH6	ENST00000389394.8	1	Low-record-burden interpretation-limited	true	451	1.000000	1.000000	1.000000	genes/DNAH6.html
 DNAH7	ENST00000312428.11	7	Low-record-burden interpretation-limited	true	379	0.142857	0.285714	1.000000	genes/DNAH7.html
-DNAH8	ENST00000327475.11	156	Large-payload / donor-burden stress	false	547	0.032051	0.096154	1.000000	genes/DNAH8.html
-DNAH9	ENST00000262442.9	157	Large-payload / donor-burden stress	false	403	0.063694	0.146497	0.942675	genes/DNAH9.html
+DNAH8	ENST00000327475.11	156	Large-payload / donor/payload-burden caveat	false	547	0.032051	0.096154	1.000000	genes/DNAH8.html
+DNAH9	ENST00000262442.9	157	Large-payload / donor/payload-burden caveat	false	403	0.063694	0.146497	0.942675	genes/DNAH9.html
 DNAI1	ENST00000242317.9	167	Compact downstream-CDS record-coverage hypothesis	false	109	0.107784	0.353293	0.982036	genes/DNAI1.html
 DNAI2	ENST00000311014.11	115	Compact downstream-CDS record-coverage hypothesis	false	72	0.173913	0.513043	1.000000	genes/DNAI2.html
 DNAJB11	ENST00000265028.8	28	Compact downstream-CDS record-coverage hypothesis	false	49	0.178571	0.750000	0.964286	genes/DNAJB11.html
@@ -1418,11 +1418,11 @@ DNMT3A	ENST00000321117.10	207	Compact downstream-CDS record-coverage hypothesis	
 DNMT3B	ENST00000328111.6	41	Compact downstream-CDS record-coverage hypothesis	false	127	0.146341	0.365854	1.000000	genes/DNMT3B.html
 DOCK1	ENST00000623213.2	1	Low-record-burden interpretation-limited	true	301	1.000000	1.000000	1.000000	genes/DOCK1.html
 DOCK11	ENST00000276202.9	14	Low-record-burden interpretation-limited	true	307	0.142857	0.285714	0.928571	genes/DOCK11.html
-DOCK2	ENST00000520908.7	34	Large-payload / donor-burden stress	false	301	0.088235	0.176471	1.000000	genes/DOCK2.html
+DOCK2	ENST00000520908.7	34	Large-payload / donor/payload-burden caveat	false	301	0.088235	0.176471	1.000000	genes/DOCK2.html
 DOCK3	ENST00000266037.10	11	Low-record-burden interpretation-limited	true	307	0.181818	0.272727	1.000000	genes/DOCK3.html
 DOCK4	ENST00000428084.6	3	Low-record-burden interpretation-limited	true	307	0.333333	1.000000	1.000000	genes/DOCK4.html
 DOCK6	ENST00000294618.12	97	Downstream-CDS high-coverage with context burden	false	277	0.061856	0.175258	1.000000	genes/DOCK6.html
-DOCK7	ENST00000635253.2	111	Large-payload / donor-burden stress	false	289	0.054054	0.144144	1.000000	genes/DOCK7.html
+DOCK7	ENST00000635253.2	111	Large-payload / donor/payload-burden caveat	false	289	0.054054	0.144144	1.000000	genes/DOCK7.html
 DOCK8	ENST00000432829.7	120	Downstream-CDS high-coverage with context burden	false	277	0.066667	0.158333	0.991667	genes/DOCK8.html
 DOHH	ENST00000427575.6	5	Low-record-burden interpretation-limited	true	19	0.600000	1.000000	1.000000	genes/DOHH.html
 DOK1	ENST00000233668.10	3	Low-record-burden interpretation-limited	true	19	0.000000	0.000000	0.000000	genes/DOK1.html
@@ -1468,7 +1468,7 @@ DSG3	ENST00000257189.5	1	Low-record-burden interpretation-limited	true	85	1.0000
 DSG4	ENST00000308128.9	17	Low-record-burden interpretation-limited	true	85	0.176471	0.470588	1.000000	genes/DSG4.html
 DSP	ENST00000379802.8	816	Downstream-CDS high-coverage with context burden	false	133	0.291667	0.611520	0.985294	genes/DSP.html
 DSPP	ENST00000651931.1	59	Compact downstream-CDS record-coverage hypothesis	false	19	0.745763	1.000000	1.000000	genes/DSPP.html
-DST	ENST00000680361.1	196	Large-payload / donor-burden stress	false	613	0.061224	0.102041	0.994898	genes/DST.html
+DST	ENST00000680361.1	196	Large-payload / donor/payload-burden caveat	false	613	0.061224	0.102041	0.994898	genes/DST.html
 DSTYK	ENST00000367162.8	6	Low-record-burden interpretation-limited	true	67	0.333333	0.833333	0.833333	genes/DSTYK.html
 DTNA	ENST00000444659.6	1	Low-record-burden interpretation-limited	true	126	1.000000	1.000000	1.000000	genes/DTNA.html
 DTNBP1	ENST00000344537.10	15	Low-record-burden interpretation-limited	true	49	0.133333	0.600000	1.000000	genes/DTNBP1.html
@@ -1484,16 +1484,16 @@ DVL1	ENST00000378888.10	24	Compact downstream-CDS record-coverage hypothesis	fal
 DVL2	ENST00000005340.10	4	Low-record-burden interpretation-limited	true	79	0.000000	0.000000	1.000000	genes/DVL2.html
 DVL3	ENST00000313143.9	19	Low-record-burden interpretation-limited	true	79	0.578947	0.894737	1.000000	genes/DVL3.html
 DYM	ENST00000675505.1	54	Compact downstream-CDS record-coverage hypothesis	false	97	0.129630	0.370370	1.000000	genes/DYM.html
-DYNC1H1	ENST00000360184.10	176	Large-payload / donor-burden stress	false	457	0.147727	0.267045	1.000000	genes/DYNC1H1.html
+DYNC1H1	ENST00000360184.10	176	Large-payload / donor/payload-burden caveat	false	457	0.147727	0.267045	1.000000	genes/DYNC1H1.html
 DYNC1I2	ENST00000397119.8	5	Low-record-burden interpretation-limited	true	97	0.200000	0.800000	1.000000	genes/DYNC1I2.html
-DYNC2H1	ENST00000375735.7	566	Large-payload / donor-burden stress	false	523	0.031802	0.102473	0.996466	genes/DYNC2H1.html
+DYNC2H1	ENST00000375735.7	566	Large-payload / donor/payload-burden caveat	false	523	0.031802	0.102473	0.996466	genes/DYNC2H1.html
 DYNC2I1	ENST00000407559.8	31	Compact downstream-CDS record-coverage hypothesis	false	139	0.161290	0.483871	1.000000	genes/DYNC2I1.html
 DYNC2I2	ENST00000372715.7	51	Compact downstream-CDS record-coverage hypothesis	false	43	0.235294	0.647059	0.882353	genes/DYNC2I2.html
 DYNC2LI1	ENST00000260605.12	71	Compact downstream-CDS record-coverage hypothesis	false	67	0.056338	0.154930	0.985915	genes/DYNC2LI1.html
 DYNLT2B	ENST00000325318.10	8	Low-record-burden interpretation-limited	true	19	0.375000	1.000000	0.750000	genes/DYNLT2B.html
 DYRK1A	ENST00000647188.2	258	Compact downstream-CDS record-coverage hypothesis	false	61	0.209302	0.686047	1.000000	genes/DYRK1A.html
 DYRK1B	ENST00000323039.10	2	Low-record-burden interpretation-limited	true	55	1.000000	1.000000	1.000000	genes/DYRK1B.html
-DYSF	ENST00000410020.8	913	Large-payload / donor-burden stress	false	325	0.041621	0.124863	0.991238	genes/DYSF.html
+DYSF	ENST00000410020.8	913	Large-payload / donor/payload-burden caveat	false	325	0.041621	0.124863	0.991238	genes/DYSF.html
 DZIP1	ENST00000376829.7	2	Low-record-burden interpretation-limited	true	127	0.500000	1.000000	1.000000	genes/DZIP1.html
 DZIP1L	ENST00000327532.7	17	Low-record-burden interpretation-limited	true	85	0.235294	0.529412	1.000000	genes/DZIP1L.html
 E2F6	ENST00000381525.8	1	Low-record-burden interpretation-limited	true	31	0.000000	0.000000	1.000000	genes/E2F6.html
@@ -1743,8 +1743,8 @@ FAT1	ENST00000441802.7	38	Downstream-CDS high-coverage with context burden	false
 FAT2	ENST00000261800.6	1	Low-record-burden interpretation-limited	true	133	1.000000	1.000000	1.000000	genes/FAT2.html
 FAT4	ENST00000394329.9	67	Downstream-CDS high-coverage with context burden	false	97	0.298507	0.492537	1.000000	genes/FAT4.html
 FBLN5	ENST00000342058.9	7	Low-record-burden interpretation-limited	true	55	0.285714	0.714286	1.000000	genes/FBLN5.html
-FBN1	ENST00000316623.10	3554	Large-payload / donor-burden stress	false	385	0.028137	0.096230	1.000000	genes/FBN1.html
-FBN2	ENST00000262464.9	122	Large-payload / donor-burden stress	false	379	0.147541	0.467213	0.991803	genes/FBN2.html
+FBN1	ENST00000316623.10	3554	Large-payload / donor/payload-burden caveat	false	385	0.028137	0.096230	1.000000	genes/FBN1.html
+FBN2	ENST00000262464.9	122	Large-payload / donor/payload-burden caveat	false	379	0.147541	0.467213	0.991803	genes/FBN2.html
 FBP1	ENST00000375326.9	57	Compact downstream-CDS record-coverage hypothesis	false	31	0.210526	0.771930	0.929825	genes/FBP1.html
 FBRS	ENST00000356166.11	2	Low-record-burden interpretation-limited	true	97	0.500000	1.000000	1.000000	genes/FBRS.html
 FBRSL1	ENST00000680143.1	1	Low-record-burden interpretation-limited	true	103	1.000000	1.000000	1.000000	genes/FBRSL1.html
@@ -1864,7 +1864,7 @@ FOXP3	ENST00000376207.10	55	Compact downstream-CDS record-coverage hypothesis	fa
 FOXP4	ENST00000307972.10	3	Low-record-burden interpretation-limited	true	91	0.666667	0.666667	1.000000	genes/FOXP4.html
 FOXRED1	ENST00000263578.10	63	Compact downstream-CDS record-coverage hypothesis	false	55	0.158730	0.507937	0.984127	genes/FOXRED1.html
 FRA10AC1	ENST00000359204.5	11	Low-record-burden interpretation-limited	true	73	0.181818	0.636364	1.000000	genes/FRA10AC1.html
-FRAS1	ENST00000512123.4	315	Large-payload / donor-burden stress	false	433	0.038095	0.104762	0.996825	genes/FRAS1.html
+FRAS1	ENST00000512123.4	315	Large-payload / donor/payload-burden caveat	false	433	0.038095	0.104762	0.996825	genes/FRAS1.html
 FREM1	ENST00000380880.4	71	Downstream-CDS high-coverage with context burden	false	211	0.098592	0.211268	1.000000	genes/FREM1.html
 FREM2	ENST00000280481.9	129	Compact local exon/block record cluster	false	133	0.534884	0.596899	0.465116	genes/FREM2.html
 FRG1	ENST00000226798.9	1	Low-record-burden interpretation-limited	true	43	1.000000	1.000000	1.000000	genes/FRG1.html
@@ -1873,7 +1873,7 @@ FRMD5	ENST00000417257.6	6	Low-record-burden interpretation-limited	true	73	0.833
 FRMD7	ENST00000298542.9	59	Compact downstream-CDS record-coverage hypothesis	false	61	0.169492	0.508475	0.915254	genes/FRMD7.html
 FRMPD4	ENST00000675598.1	20	Compact downstream-CDS record-coverage hypothesis	false	91	0.400000	0.700000	1.000000	genes/FRMPD4.html
 FRRS1L	ENST00000561981.5	39	Compact local exon/block record cluster	false	19	0.384615	0.923077	0.641026	genes/FRRS1L.html
-FRYL	ENST00000358350.9	23	Large-payload / donor-burden stress	false	373	0.086957	0.217391	1.000000	genes/FRYL.html
+FRYL	ENST00000358350.9	23	Large-payload / donor/payload-burden caveat	false	373	0.086957	0.217391	1.000000	genes/FRYL.html
 FSCN2	ENST00000417245.7	3	Low-record-burden interpretation-limited	true	19	0.333333	1.000000	0.666667	genes/FSCN2.html
 FSD1L	ENST00000481272.6	1	Low-record-burden interpretation-limited	true	73	1.000000	1.000000	1.000000	genes/FSD1L.html
 FSHB	ENST00000533718.2	5	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/FSHB.html
@@ -2231,8 +2231,8 @@ HELZ	ENST00000358691.10	1	Low-record-burden interpretation-limited	true	187	1.00
 HENMT1	ENST00000651461.1	2	Low-record-burden interpretation-limited	true	37	0.500000	1.000000	1.000000	genes/HENMT1.html
 HEPACAM	ENST00000298251.5	23	Compact downstream-CDS record-coverage hypothesis	false	31	0.478261	0.913043	1.000000	genes/HEPACAM.html
 HEPHL1	ENST00000315765.10	3	Low-record-burden interpretation-limited	true	109	0.333333	0.666667	1.000000	genes/HEPHL1.html
-HERC1	ENST00000443617.7	50	Large-payload / donor-burden stress	false	457	0.100000	0.180000	1.000000	genes/HERC1.html
-HERC2	ENST00000261609.13	23	Large-payload / donor-burden stress	false	547	0.086957	0.173913	1.000000	genes/HERC2.html
+HERC1	ENST00000443617.7	50	Large-payload / donor/payload-burden caveat	false	457	0.100000	0.180000	1.000000	genes/HERC1.html
+HERC2	ENST00000261609.13	23	Large-payload / donor/payload-burden caveat	false	547	0.086957	0.173913	1.000000	genes/HERC2.html
 HERPUD1	ENST00000439977.7	1	Low-record-burden interpretation-limited	true	37	1.000000	1.000000	1.000000	genes/HERPUD1.html
 HES7	ENST00000541682.7	7	Low-record-burden interpretation-limited	true	13	0.428571	0.857143	1.000000	genes/HES7.html
 HESX1	ENST00000295934.8	21	Compact local exon/block record cluster	false	13	0.571429	1.000000	0.761905	genes/HESX1.html
@@ -2333,17 +2333,17 @@ HSPA9	ENST00000297185.9	6	Low-record-burden interpretation-limited	true	91	0.500
 HSPB1	ENST00000248553.7	39	Compact local exon/block record cluster	false	8	0.435897	1.000000	0.717949	genes/HSPB1.html
 HSPB8	ENST00000281938.7	16	Low-record-burden interpretation-limited	true	8	0.625000	1.000000	1.000000	genes/HSPB8.html
 HSPD1	ENST00000388968.8	8	Low-record-burden interpretation-limited	true	61	0.625000	0.875000	1.000000	genes/HSPD1.html
-HSPG2	ENST00000374695.8	116	Large-payload / donor-burden stress	false	571	0.034483	0.112069	1.000000	genes/HSPG2.html
+HSPG2	ENST00000374695.8	116	Large-payload / donor/payload-burden caveat	false	571	0.034483	0.112069	1.000000	genes/HSPG2.html
 HTR2C	ENST00000276198.6	1	Low-record-burden interpretation-limited	true	25	1.000000	1.000000	1.000000	genes/HTR2C.html
 HTRA1	ENST00000368984.8	40	Compact local exon/block record cluster	false	43	0.325000	0.900000	0.750000	genes/HTRA1.html
 HTRA2	ENST00000258080.8	17	Low-record-burden interpretation-limited	true	37	0.411765	0.764706	0.647059	genes/HTRA2.html
 HTT	ENST00000355072.11	10	Low-record-burden interpretation-limited	true	391	0.400000	0.400000	0.600000	genes/HTT.html
-HUWE1	ENST00000262854.11	75	Large-payload / donor-burden stress	false	493	0.133333	0.373333	1.000000	genes/HUWE1.html
+HUWE1	ENST00000262854.11	75	Large-payload / donor/payload-burden caveat	false	493	0.133333	0.373333	1.000000	genes/HUWE1.html
 HYAL1	ENST00000395144.7	53	Compact downstream-CDS record-coverage hypothesis	false	13	0.905660	1.000000	1.000000	genes/HYAL1.html
 HYAL2	ENST00000357750.9	11	Low-record-burden interpretation-limited	true	13	0.727273	1.000000	1.000000	genes/HYAL2.html
 HYAL3	ENST00000336307.6	1	Low-record-burden interpretation-limited	true	13	0.000000	0.000000	1.000000	genes/HYAL3.html
 HYCC1	ENST00000432176.7	21	Compact downstream-CDS record-coverage hypothesis	false	55	0.190476	0.619048	1.000000	genes/HYCC1.html
-HYDIN	ENST00000393567.7	66	Large-payload / donor-burden stress	false	505	0.045455	0.151515	1.000000	genes/HYDIN.html
+HYDIN	ENST00000393567.7	66	Large-payload / donor/payload-burden caveat	false	505	0.045455	0.151515	1.000000	genes/HYDIN.html
 HYKK	ENST00000388988.9	1	Low-record-burden interpretation-limited	true	19	0.000000	0.000000	1.000000	genes/HYKK.html
 HYLS1	ENST00000425380.7	37	Compact downstream-CDS record-coverage hypothesis	false	8	0.567568	0.567568	1.000000	genes/HYLS1.html
 HYOU1	ENST00000617285.5	2	Low-record-burden interpretation-limited	true	145	0.500000	1.000000	1.000000	genes/HYOU1.html
@@ -2496,7 +2496,7 @@ ITIH6	ENST00000218436.7	1	Low-record-burden interpretation-limited	true	67	1.000
 ITK	ENST00000422843.8	21	Compact downstream-CDS record-coverage hypothesis	false	91	0.238095	0.428571	0.857143	genes/ITK.html
 ITM2B	ENST00000647800.2	4	Low-record-burden interpretation-limited	true	25	1.000000	1.000000	1.000000	genes/ITM2B.html
 ITPA	ENST00000380113.8	36	Compact downstream-CDS record-coverage hypothesis	false	37	0.222222	0.777778	0.916667	genes/ITPA.html
-ITPR1	ENST00000649015.2	85	Large-payload / donor-burden stress	false	361	0.129412	0.247059	1.000000	genes/ITPR1.html
+ITPR1	ENST00000649015.2	85	Large-payload / donor/payload-burden caveat	false	361	0.129412	0.247059	1.000000	genes/ITPR1.html
 ITPR2	ENST00000381340.8	2	Low-record-burden interpretation-limited	true	331	0.500000	1.000000	1.000000	genes/ITPR2.html
 ITPR3	ENST00000605930.3	6	Low-record-burden interpretation-limited	true	337	0.333333	0.333333	1.000000	genes/ITPR3.html
 ITSN1	ENST00000381318.8	24	Compact downstream-CDS record-coverage hypothesis	false	229	0.125000	0.333333	1.000000	genes/ITSN1.html
@@ -2669,8 +2669,8 @@ KLKB1	ENST00000264690.11	13	Low-record-burden interpretation-limited	true	79	0.3
 KLLN	ENST00000445946.5	4	Low-record-burden interpretation-limited	true	1	1.000000			genes/KLLN.html
 KMT2A	ENST00000534358.8	520	Downstream-CDS high-coverage with context burden	false	205	0.280769	0.367308	0.965385	genes/KMT2A.html
 KMT2B	ENST00000420124.4	137	Downstream-CDS high-coverage with context burden	false	211	0.175182	0.284672	0.934307	genes/KMT2B.html
-KMT2C	ENST00000262189.11	174	Large-payload / donor-burden stress	false	343	0.126437	0.275862	0.988506	genes/KMT2C.html
-KMT2D	ENST00000301067.12	1026	Large-payload / donor-burden stress	false	319	0.194932	0.243665	1.000000	genes/KMT2D.html
+KMT2C	ENST00000262189.11	174	Large-payload / donor/payload-burden caveat	false	343	0.126437	0.275862	0.988506	genes/KMT2C.html
+KMT2D	ENST00000301067.12	1026	Large-payload / donor/payload-burden caveat	false	319	0.194932	0.243665	1.000000	genes/KMT2D.html
 KMT2E	ENST00000311117.8	136	Downstream-CDS high-coverage with context burden	false	151	0.169118	0.294118	1.000000	genes/KMT2E.html
 KMT5B	ENST00000304363.9	71	Compact downstream-CDS record-coverage hypothesis	false	55	0.352113	0.718310	1.000000	genes/KMT5B.html
 KNG1	ENST00000644859.2	9	Low-record-burden interpretation-limited	true	49	0.444444	0.777778	1.000000	genes/KNG1.html
@@ -2716,11 +2716,11 @@ L3MBTL2	ENST00000216237.10	1	Low-record-burden interpretation-limited	true	91	1.
 LACC1	ENST00000325686.7	8	Low-record-burden interpretation-limited	true	30	0.500000	1.000000	1.000000	genes/LACC1.html
 LACTB	ENST00000261893.9	1	Low-record-burden interpretation-limited	true	25	1.000000	1.000000	1.000000	genes/LACTB.html
 LAGE3	ENST00000357360.5	3	Low-record-burden interpretation-limited	true	8	0.333333	1.000000	1.000000	genes/LAGE3.html
-LAMA1	ENST00000389658.4	125	Large-payload / donor-burden stress	false	367	0.064000	0.144000	0.992000	genes/LAMA1.html
-LAMA2	ENST00000421865.3	953	Large-payload / donor-burden stress	false	379	0.030430	0.098636	0.985310	genes/LAMA2.html
-LAMA3	ENST00000313654.14	266	Large-payload / donor-burden stress	false	439	0.045113	0.161654	1.000000	genes/LAMA3.html
+LAMA1	ENST00000389658.4	125	Large-payload / donor/payload-burden caveat	false	367	0.064000	0.144000	0.992000	genes/LAMA1.html
+LAMA2	ENST00000421865.3	953	Large-payload / donor/payload-burden caveat	false	379	0.030430	0.098636	0.985310	genes/LAMA2.html
+LAMA3	ENST00000313654.14	266	Large-payload / donor/payload-burden caveat	false	439	0.045113	0.161654	1.000000	genes/LAMA3.html
 LAMA4	ENST00000230538.12	3	Low-record-burden interpretation-limited	true	223	0.333333	0.666667	1.000000	genes/LAMA4.html
-LAMA5	ENST00000252999.7	24	Large-payload / donor-burden stress	false	469	0.125000	0.208333	1.000000	genes/LAMA5.html
+LAMA5	ENST00000252999.7	24	Large-payload / donor/payload-burden caveat	false	469	0.125000	0.208333	1.000000	genes/LAMA5.html
 LAMB1	ENST00000222399.11	42	Downstream-CDS high-coverage with context burden	false	193	0.071429	0.261905	1.000000	genes/LAMB1.html
 LAMB2	ENST00000305544.9	108	Downstream-CDS high-coverage with context burden	false	181	0.092593	0.259259	0.990741	genes/LAMB2.html
 LAMB3	ENST00000356082.9	305	Compact downstream-CDS record-coverage hypothesis	false	127	0.088525	0.298361	1.000000	genes/LAMB3.html
@@ -2820,7 +2820,7 @@ LPIN1	ENST00000674199.1	55	Compact downstream-CDS record-coverage hypothesis	fal
 LPIN2	ENST00000677752.1	45	Compact downstream-CDS record-coverage hypothesis	false	109	0.133333	0.466667	1.000000	genes/LPIN2.html
 LPL	ENST00000650287.1	158	Compact downstream-CDS record-coverage hypothesis	false	48	0.265823	0.740506	0.962025	genes/LPL.html
 LRAT	ENST00000336356.4	34	Compact downstream-CDS record-coverage hypothesis	false	8	0.882353	1.000000	1.000000	genes/LRAT.html
-LRBA	ENST00000651943.2	186	Large-payload / donor-burden stress	false	331	0.069892	0.193548	1.000000	genes/LRBA.html
+LRBA	ENST00000651943.2	186	Large-payload / donor/payload-burden caveat	false	331	0.069892	0.193548	1.000000	genes/LRBA.html
 LRCH2	ENST00000317135.13	1	Low-record-burden interpretation-limited	true	115	1.000000	1.000000	1.000000	genes/LRCH2.html
 LRFN1	ENST00000248668.5	1	Low-record-burden interpretation-limited	true	19	1.000000	1.000000	1.000000	genes/LRFN1.html
 LRFN4	ENST00000309602.5	1	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/LRFN4.html
@@ -2831,7 +2831,7 @@ LRMDA	ENST00000611255.5	11	Low-record-burden interpretation-limited	true	31	0.36
 LRP1	ENST00000243077.8	6	Low-record-burden interpretation-limited	true	523	0.166667	0.333333	1.000000	genes/LRP1.html
 LRP1-AS	ENST00000555461.1	1	Low-record-burden interpretation-limited	true	3	0.000000	0.000000		genes/LRP1-AS.html
 LRP1B	ENST00000389484.8	6	Low-record-burden interpretation-limited	true	535	0.333333	0.666667	1.000000	genes/LRP1B.html
-LRP2	ENST00000649046.1	205	Large-payload / donor-burden stress	false	463	0.039024	0.112195	1.000000	genes/LRP2.html
+LRP2	ENST00000649046.1	205	Large-payload / donor/payload-burden caveat	false	463	0.039024	0.112195	1.000000	genes/LRP2.html
 LRP4	ENST00000378623.6	46	Downstream-CDS high-coverage with context burden	false	217	0.065217	0.239130	1.000000	genes/LRP4.html
 LRP5	ENST00000294304.12	215	Compact downstream-CDS record-coverage hypothesis	false	127	0.148837	0.400000	0.976744	genes/LRP5.html
 LRP6	ENST00000261349.9	71	Compact downstream-CDS record-coverage hypothesis	false	127	0.112676	0.323944	1.000000	genes/LRP6.html
@@ -2868,7 +2868,7 @@ LYN	ENST00000519728.6	4	Low-record-burden interpretation-limited	true	67	1.00000
 LYRM4	ENST00000330636.9	1	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/LYRM4.html
 LYRM7	ENST00000379380.9	14	Low-record-burden interpretation-limited	true	19	0.285714	1.000000	0.928571	genes/LYRM7.html
 LYSET	ENST00000415050.3	3	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/LYSET.html
-LYST	ENST00000389793.7	272	Large-payload / donor-burden stress	false	307	0.154412	0.297794	1.000000	genes/LYST.html
+LYST	ENST00000389793.7	272	Large-payload / donor/payload-burden caveat	false	307	0.154412	0.297794	1.000000	genes/LYST.html
 LYZ	ENST00000261267.7	4	Low-record-burden interpretation-limited	true	13	1.000000	1.000000	1.000000	genes/LYZ.html
 LZTFL1	ENST00000296135.11	21	Compact downstream-CDS record-coverage hypothesis	false	49	0.285714	0.666667	0.952381	genes/LZTFL1.html
 LZTR1	ENST00000646124.2	798	Compact downstream-CDS record-coverage hypothesis	false	115	0.078947	0.293233	0.938596	genes/LZTR1.html
@@ -2876,7 +2876,7 @@ LZTS1	ENST00000381569.5	2	Low-record-burden interpretation-limited	true	13	0.500
 M1AP	ENST00000421985.2	3	Low-record-burden interpretation-limited	true	55	0.333333	0.333333	1.000000	genes/M1AP.html
 MAB21L1	ENST00000379919.6	8	Low-record-burden interpretation-limited	true	1	1.000000			genes/MAB21L1.html
 MAB21L2	ENST00000317605.6	8	Low-record-burden interpretation-limited	true	1	1.000000			genes/MAB21L2.html
-MACF1	ENST00000564288.6	20	Large-payload / donor-burden stress	false	595	0.300000	0.550000	1.000000	genes/MACF1.html
+MACF1	ENST00000564288.6	20	Large-payload / donor/payload-burden caveat	false	595	0.300000	0.550000	1.000000	genes/MACF1.html
 MACROD2	ENST00000684519.1	1	Low-record-burden interpretation-limited	true	97	0.000000	0.000000	1.000000	genes/MACROD2.html
 MACROH2A1	ENST00000511689.6	1	Low-record-burden interpretation-limited	true	43	1.000000	1.000000	1.000000	genes/MACROH2A1.html
 MAD1L1	ENST00000265854.12	6	Low-record-burden interpretation-limited	true	103	0.333333	0.500000	1.000000	genes/MAD1L1.html
@@ -3148,7 +3148,7 @@ MTM1	ENST00000370396.7	267	Compact downstream-CDS record-coverage hypothesis	fal
 MTMR10	ENST00000435680.6	26	Compact downstream-CDS record-coverage hypothesis	false	85	0.000000	0.000000	1.000000	genes/MTMR10.html
 MTMR2	ENST00000346299.10	60	Compact downstream-CDS record-coverage hypothesis	false	79	0.150000	0.550000	0.983333	genes/MTMR2.html
 MTO1	ENST00000498286.6	68	Compact downstream-CDS record-coverage hypothesis	false	61	0.161765	0.529412	0.911765	genes/MTO1.html
-MTOR	ENST00000361445.9	52	Large-payload / donor-burden stress	false	337	0.173077	0.288462	1.000000	genes/MTOR.html
+MTOR	ENST00000361445.9	52	Large-payload / donor/payload-burden caveat	false	337	0.173077	0.288462	1.000000	genes/MTOR.html
 MTPAP	ENST00000263063.9	2	Low-record-burden interpretation-limited	true	43	1.000000	1.000000	1.000000	genes/MTPAP.html
 MTR	ENST00000366577.10	105	Compact downstream-CDS record-coverage hypothesis	false	187	0.104762	0.257143	0.980952	genes/MTR.html
 MTRFR	ENST00000253233.6	23	Compact downstream-CDS record-coverage hypothesis	false	8	0.521739	0.956522	1.000000	genes/MTRFR.html
@@ -3196,7 +3196,7 @@ MYLK3	ENST00000394809.9	1	Low-record-burden interpretation-limited	true	67	1.000
 MYMK	ENST00000339996.4	8	Low-record-burden interpretation-limited	true	19	0.375000	1.000000	0.875000	genes/MYMK.html
 MYMX	ENST00000573382.3	3	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/MYMX.html
 MYO10	ENST00000513610.6	1	Low-record-burden interpretation-limited	true	235	1.000000	1.000000	1.000000	genes/MYO10.html
-MYO15A	ENST00000647165.2	714	Large-payload / donor-burden stress	false	385	0.249300	0.289916	1.000000	genes/MYO15A.html
+MYO15A	ENST00000647165.2	714	Large-payload / donor/payload-burden caveat	false	385	0.249300	0.289916	1.000000	genes/MYO15A.html
 MYO16	ENST00000457511.7	1	Low-record-burden interpretation-limited	true	199	1.000000	1.000000	1.000000	genes/MYO16.html
 MYO18B	ENST00000335473.12	140	Downstream-CDS high-coverage with context burden	false	252	0.214286	0.278571	1.000000	genes/MYO18B.html
 MYO19	ENST00000614623.5	6	Low-record-burden interpretation-limited	true	145	0.000000	0.000000	0.000000	genes/MYO19.html
@@ -3253,9 +3253,9 @@ NARS2	ENST00000281038.10	34	Compact downstream-CDS record-coverage hypothesis	fa
 NAV3	ENST00000397909.7	3	Low-record-burden interpretation-limited	true	229	0.333333	0.666667	1.000000	genes/NAV3.html
 NAXD	ENST00000680254.1	17	Low-record-burden interpretation-limited	true	49	0.176471	0.529412	0.882353	genes/NAXD.html
 NAXE	ENST00000368235.8	22	Compact downstream-CDS record-coverage hypothesis	false	25	0.272727	0.909091	0.818182	genes/NAXE.html
-NBAS	ENST00000281513.10	245	Large-payload / donor-burden stress	false	301	0.065306	0.167347	0.975510	genes/NBAS.html
-NBEA	ENST00000379939.7	81	Large-payload / donor-burden stress	false	343	0.098765	0.234568	1.000000	genes/NBEA.html
-NBEAL2	ENST00000450053.8	72	Large-payload / donor-burden stress	false	313	0.111111	0.152778	1.000000	genes/NBEAL2.html
+NBAS	ENST00000281513.10	245	Large-payload / donor/payload-burden caveat	false	301	0.065306	0.167347	0.975510	genes/NBAS.html
+NBEA	ENST00000379939.7	81	Large-payload / donor/payload-burden caveat	false	343	0.098765	0.234568	1.000000	genes/NBEA.html
+NBEAL2	ENST00000450053.8	72	Large-payload / donor/payload-burden caveat	false	313	0.111111	0.152778	1.000000	genes/NBEAL2.html
 NBN	ENST00000265433.8	531	Tumor-predisposition control/caution	false	85	0.163842	0.463277	0.983051	genes/NBN.html
 NCAM1	ENST00000316851.12	1	Low-record-burden interpretation-limited	true	109	1.000000	1.000000	1.000000	genes/NCAM1.html
 NCAPD2	ENST00000315579.10	6	Low-record-burden interpretation-limited	true	181	0.166667	0.500000	1.000000	genes/NCAPD2.html
@@ -3316,7 +3316,7 @@ NDUFS7	ENST00000233627.14	20	Compact downstream-CDS record-coverage hypothesis	f
 NDUFS8	ENST00000313468.10	18	Low-record-burden interpretation-limited	true	31	0.500000	1.000000	1.000000	genes/NDUFS8.html
 NDUFV1	ENST00000322776.11	68	Compact downstream-CDS record-coverage hypothesis	false	49	0.250000	0.647059	0.926471	genes/NDUFV1.html
 NDUFV2	ENST00000318388.11	17	Low-record-burden interpretation-limited	true	37	0.294118	0.882353	0.941176	genes/NDUFV2.html
-NEB	ENST00000397345.8	1871	Large-payload / donor-burden stress	false	1081	0.016034	0.056654	1.000000	genes/NEB.html
+NEB	ENST00000397345.8	1871	Large-payload / donor/payload-burden caveat	false	1081	0.016034	0.056654	1.000000	genes/NEB.html
 NEBL	ENST00000377122.9	1	Low-record-burden interpretation-limited	true	157	1.000000	1.000000	1.000000	genes/NEBL.html
 NECAP1	ENST00000339754.11	5	Low-record-burden interpretation-limited	true	37	0.400000	1.000000	0.600000	genes/NECAP1.html
 NECTIN1	ENST00000264025.8	8	Low-record-burden interpretation-limited	true	25	0.375000	1.000000	1.000000	genes/NECTIN1.html
@@ -3503,7 +3503,7 @@ NYX	ENST00000378220.3	55	Compact downstream-CDS record-coverage hypothesis	false
 OAS1	ENST00000202917.10	2	Low-record-burden interpretation-limited	true	25	0.500000	1.000000	1.000000	genes/OAS1.html
 OAS2	ENST00000392583.7	1	Low-record-burden interpretation-limited	true	49	1.000000	1.000000	1.000000	genes/OAS2.html
 OAT	ENST00000368845.6	150	Compact downstream-CDS record-coverage hypothesis	false	49	0.146667	0.586667	1.000000	genes/OAT.html
-OBSCN	ENST00000680850.1	55	Large-payload / donor-burden stress	false	685	0.090909	0.109091	1.000000	genes/OBSCN.html
+OBSCN	ENST00000680850.1	55	Large-payload / donor/payload-burden caveat	false	685	0.090909	0.109091	1.000000	genes/OBSCN.html
 OBSL1	ENST00000404537.6	73	Compact local exon/block record cluster	false	115	0.342466	0.684932	0.671233	genes/OBSL1.html
 OCA2	ENST00000354638.8	309	Compact downstream-CDS record-coverage hypothesis	false	133	0.077670	0.258900	1.000000	genes/OCA2.html
 OCLN	ENST00000396442.7	22	Compact downstream-CDS record-coverage hypothesis	false	43	0.500000	0.863636	1.000000	genes/OCLN.html
@@ -3543,8 +3543,8 @@ OSTM1	ENST00000193322.8	27	Compact local exon/block record cluster	false	25	0.40
 OTC	ENST00000039007.5	438	Compact downstream-CDS record-coverage hypothesis	false	49	0.196347	0.636986	0.968037	genes/OTC.html
 OTOA	ENST00000646100.2	84	Compact downstream-CDS record-coverage hypothesis	false	163	0.107143	0.321429	1.000000	genes/OTOA.html
 OTOF	ENST00000272371.7	355	Downstream-CDS high-coverage with context burden	false	270	0.056338	0.154930	0.991549	genes/OTOF.html
-OTOG	ENST00000399397.6	130	Large-payload / donor-burden stress	false	325	0.169231	0.261538	0.984615	genes/OTOG.html
-OTOGL	ENST00000547103.7	99	Large-payload / donor-burden stress	false	343	0.050505	0.161616	1.000000	genes/OTOGL.html
+OTOG	ENST00000399397.6	130	Large-payload / donor/payload-burden caveat	false	325	0.169231	0.261538	0.984615	genes/OTOG.html
+OTOGL	ENST00000547103.7	99	Large-payload / donor/payload-burden caveat	false	343	0.050505	0.161616	1.000000	genes/OTOGL.html
 OTOP2	ENST00000331427.9	1	Low-record-burden interpretation-limited	true	31	0.000000	0.000000	0.000000	genes/OTOP2.html
 OTUD5	ENST00000376488.8	9	Low-record-burden interpretation-limited	true	43	0.222222	0.777778	1.000000	genes/OTUD5.html
 OTUD6B	ENST00000404789.8	20	Compact downstream-CDS record-coverage hypothesis	false	31	0.400000	0.950000	0.950000	genes/OTUD6B.html
@@ -3740,14 +3740,14 @@ PHOX2A	ENST00000298231.5	2	Low-record-burden interpretation-limited	true	8	0.500
 PHOX2B	ENST00000226382.4	82	Compact downstream-CDS record-coverage hypothesis	false	8	0.682927	1.000000	0.878049	genes/PHOX2B.html
 PHYH	ENST00000263038.9	71	Compact downstream-CDS record-coverage hypothesis	false	43	0.253521	0.760563	0.929577	genes/PHYH.html
 PI4K2A	ENST00000370631.4	2	Low-record-burden interpretation-limited	true	43	0.500000	1.000000	0.500000	genes/PI4K2A.html
-PI4KA	ENST00000255882.11	42	Large-payload / donor-burden stress	false	319	0.071429	0.166667	1.000000	genes/PI4KA.html
+PI4KA	ENST00000255882.11	42	Large-payload / donor/payload-burden caveat	false	319	0.071429	0.166667	1.000000	genes/PI4KA.html
 PI4KB	ENST00000368873.6	4	Low-record-burden interpretation-limited	true	61	0.250000	0.500000	1.000000	genes/PI4KB.html
 PIAS1	ENST00000249636.11	1	Low-record-burden interpretation-limited	true	73	1.000000	1.000000	1.000000	genes/PIAS1.html
 PIBF1	ENST00000326291.11	17	Low-record-burden interpretation-limited	true	97	0.176471	0.470588	1.000000	genes/PIBF1.html
 PID1	ENST00000392055.8	1	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/PID1.html
 PIDD1	ENST00000347755.10	15	Low-record-burden interpretation-limited	true	85	0.266667	0.533333	1.000000	genes/PIDD1.html
-PIEZO1	ENST00000301015.14	120	Large-payload / donor-burden stress	false	295	0.075000	0.158333	1.000000	genes/PIEZO1.html
-PIEZO2	ENST00000674853.1	134	Large-payload / donor-burden stress	false	325	0.082090	0.134328	0.992537	genes/PIEZO2.html
+PIEZO1	ENST00000301015.14	120	Large-payload / donor/payload-burden caveat	false	295	0.075000	0.158333	1.000000	genes/PIEZO1.html
+PIEZO2	ENST00000674853.1	134	Large-payload / donor/payload-burden caveat	false	325	0.082090	0.134328	0.992537	genes/PIEZO2.html
 PIGA	ENST00000333590.6	49	Compact downstream-CDS record-coverage hypothesis	false	25	0.591837	0.979592	1.000000	genes/PIGA.html
 PIGB	ENST00000164305.10	32	Compact downstream-CDS record-coverage hypothesis	false	61	0.156250	0.562500	0.906250	genes/PIGB.html
 PIGC	ENST00000344529.5	7	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/PIGC.html
@@ -3791,10 +3791,10 @@ PITX3	ENST00000370002.8	9	Low-record-burden interpretation-limited	true	13	0.888
 PIWIL1	ENST00000245255.7	1	Low-record-burden interpretation-limited	true	115	1.000000	1.000000	1.000000	genes/PIWIL1.html
 PJVK	ENST00000644580.2	46	Compact downstream-CDS record-coverage hypothesis	false	31	0.282609	0.739130	1.000000	genes/PJVK.html
 PKD1	ENST00000262304.9	2139	Downstream-CDS high-coverage with context burden	false	265	0.221599	0.305750	0.978495	genes/PKD1.html
-PKD1L1	ENST00000289672.7	60	Large-payload / donor-burden stress	false	331	0.066667	0.233333	1.000000	genes/PKD1L1.html
+PKD1L1	ENST00000289672.7	60	Large-payload / donor/payload-burden caveat	false	331	0.066667	0.233333	1.000000	genes/PKD1L1.html
 PKD2	ENST00000237596.7	428	Compact downstream-CDS record-coverage hypothesis	false	79	0.172897	0.518692	0.834112	genes/PKD2.html
 PKDCC	ENST00000294964.6	20	Compact local exon/block record cluster	false	31	0.550000	1.000000	0.500000	genes/PKDCC.html
-PKHD1	ENST00000371117.8	1558	Large-payload / donor-burden stress	false	391	0.126444	0.185494	1.000000	genes/PKHD1.html
+PKHD1	ENST00000371117.8	1558	Large-payload / donor/payload-burden caveat	false	391	0.126444	0.185494	1.000000	genes/PKHD1.html
 PKHD1L1	ENST00000378402.10	7	Low-record-burden interpretation-limited	true	457	0.142857	0.142857	1.000000	genes/PKHD1L1.html
 PKIG	ENST00000372886.6	1	Low-record-burden interpretation-limited	true	13	0.000000	0.000000	1.000000	genes/PKIG.html
 PKLR	ENST00000342741.6	113	Compact downstream-CDS record-coverage hypothesis	false	55	0.203540	0.681416	0.973451	genes/PKLR.html
@@ -4201,7 +4201,7 @@ REEP6	ENST00000233596.8	26	Compact downstream-CDS record-coverage hypothesis	fal
 REL	ENST00000394479.4	7	Low-record-burden interpretation-limited	true	49	0.285714	0.571429	1.000000	genes/REL.html
 RELA	ENST00000406246.8	42	Compact downstream-CDS record-coverage hypothesis	false	55	0.309524	0.571429	1.000000	genes/RELA.html
 RELB	ENST00000221452.13	2	Low-record-burden interpretation-limited	true	61	0.500000	1.000000	1.000000	genes/RELB.html
-RELN	ENST00000428762.6	117	Large-payload / donor-burden stress	false	379	0.042735	0.128205	0.982906	genes/RELN.html
+RELN	ENST00000428762.6	117	Large-payload / donor/payload-burden caveat	false	379	0.042735	0.128205	0.982906	genes/RELN.html
 RELT	ENST00000064780.7	8	Low-record-burden interpretation-limited	true	55	0.375000	0.625000	1.000000	genes/RELT.html
 REN	ENST00000272190.9	23	Compact local exon/block record cluster	false	49	0.347826	0.782609	0.652174	genes/REN.html
 REPS1	ENST00000450536.7	1	Low-record-burden interpretation-limited	true	109	1.000000	1.000000	1.000000	genes/REPS1.html
@@ -4275,7 +4275,7 @@ RNF170	ENST00000527424.6	6	Low-record-burden interpretation-limited	true	31	0.33
 RNF2	ENST00000367510.8	1	Low-record-burden interpretation-limited	true	31	1.000000	1.000000	1.000000	genes/RNF2.html
 RNF207	ENST00000377939.5	1	Low-record-burden interpretation-limited	true	97	1.000000	1.000000	1.000000	genes/RNF207.html
 RNF212B	ENST00000430154.7	1	Low-record-burden interpretation-limited	true	79	1.000000	1.000000	1.000000	genes/RNF212B.html
-RNF213	ENST00000582970.6	22	Large-payload / donor-burden stress	false	397	0.363636	0.772727	1.000000	genes/RNF213.html
+RNF213	ENST00000582970.6	22	Large-payload / donor/payload-burden caveat	false	397	0.363636	0.772727	1.000000	genes/RNF213.html
 RNF216	ENST00000389902.8	23	Compact downstream-CDS record-coverage hypothesis	false	91	0.347826	0.478261	1.000000	genes/RNF216.html
 RNF220	ENST00000361799.7	2	Low-record-burden interpretation-limited	true	79	1.000000	1.000000	1.000000	genes/RNF220.html
 RNF31	ENST00000324103.11	3	Low-record-burden interpretation-limited	true	115	0.333333	0.333333	1.000000	genes/RNF31.html
@@ -4377,8 +4377,8 @@ RUVBL1	ENST00000322623.10	4	Low-record-burden interpretation-limited	true	55	0.0
 RXFP2	ENST00000298386.7	2	Low-record-burden interpretation-limited	true	97	0.500000	1.000000	1.000000	genes/RXFP2.html
 RXRA	ENST00000481739.2	1	Low-record-burden interpretation-limited	true	49	1.000000	1.000000	1.000000	genes/RXRA.html
 RXYLT1	ENST00000261234.11	56	Compact downstream-CDS record-coverage hypothesis	false	25	0.285714	0.839286	0.875000	genes/RXYLT1.html
-RYR1	ENST00000359596.8	770	Large-payload / donor-burden stress	false	625	0.066234	0.131169	0.998701	genes/RYR1.html
-RYR2	ENST00000366574.7	254	Large-payload / donor-burden stress	false	619	0.204724	0.295276	0.992126	genes/RYR2.html
+RYR1	ENST00000359596.8	770	Large-payload / donor/payload-burden caveat	false	625	0.066234	0.131169	0.998701	genes/RYR1.html
+RYR2	ENST00000366574.7	254	Large-payload / donor/payload-burden caveat	false	619	0.204724	0.295276	0.992126	genes/RYR2.html
 RYR3	ENST00000634891.2	1	Low-record-burden interpretation-limited	true	613	1.000000	1.000000	1.000000	genes/RYR3.html
 S100PBP	ENST00000373475.10	1	Low-record-burden interpretation-limited	true	31	0.000000	0.000000	0.000000	genes/S100PBP.html
 S1PR2	ENST00000646641.1	2	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/S1PR2.html
@@ -4855,8 +4855,8 @@ SPRED2	ENST00000356388.9	4	Low-record-burden interpretation-limited	true	25	0.50
 SPRTN	ENST00000295050.12	4	Low-record-burden interpretation-limited	true	19	0.500000	1.000000	1.000000	genes/SPRTN.html
 SPRY1	ENST00000651917.1	1	Low-record-burden interpretation-limited	true	8	1.000000	1.000000	1.000000	genes/SPRY1.html
 SPRY4	ENST00000434127.3	1	Low-record-burden interpretation-limited	true	4	1.000000	1.000000	1.000000	genes/SPRY4.html
-SPTA1	ENST00000643759.2	210	Large-payload / donor-burden stress	false	301	0.066667	0.142857	0.995238	genes/SPTA1.html
-SPTAN1	ENST00000372739.7	131	Large-payload / donor-burden stress	false	331	0.145038	0.236641	1.000000	genes/SPTAN1.html
+SPTA1	ENST00000643759.2	210	Large-payload / donor/payload-burden caveat	false	301	0.066667	0.142857	0.995238	genes/SPTA1.html
+SPTAN1	ENST00000372739.7	131	Large-payload / donor/payload-burden caveat	false	331	0.145038	0.236641	1.000000	genes/SPTAN1.html
 SPTB	ENST00000644917.1	557	Downstream-CDS high-coverage with context burden	false	205	0.140036	0.324955	1.000000	genes/SPTB.html
 SPTBN1	ENST00000356805.9	59	Downstream-CDS high-coverage with context burden	false	205	0.118644	0.288136	1.000000	genes/SPTBN1.html
 SPTBN2	ENST00000533211.6	56	Downstream-CDS high-coverage with context burden	false	217	0.125000	0.285714	1.000000	genes/SPTBN2.html
@@ -4966,7 +4966,7 @@ SYK	ENST00000375754.9	3	Low-record-burden interpretation-limited	true	73	0.33333
 SYN1	ENST00000295987.13	67	Compact downstream-CDS record-coverage hypothesis	false	67	0.253731	0.567164	0.820896	genes/SYN1.html
 SYN3	ENST00000358763.7	12	Low-record-burden interpretation-limited	true	73	0.083333	0.083333	1.000000	genes/SYN3.html
 SYNCRIP	ENST00000369622.8	5	Low-record-burden interpretation-limited	true	55	0.400000	0.800000	1.000000	genes/SYNCRIP.html
-SYNE1	ENST00000367255.10	379	Large-payload / donor-burden stress	false	865	0.081794	0.110818	1.000000	genes/SYNE1.html
+SYNE1	ENST00000367255.10	379	Large-payload / donor/payload-burden caveat	false	865	0.081794	0.110818	1.000000	genes/SYNE1.html
 SYNE2	ENST00000555002.6	10	Low-record-burden interpretation-limited	true	685	0.200000	0.300000	1.000000	genes/SYNE2.html
 SYNE4	ENST00000324444.9	42	Compact downstream-CDS record-coverage hypothesis	false	37	0.238095	0.833333	0.904762	genes/SYNE4.html
 SYNGAP1	ENST00000646630.1	433	Compact downstream-CDS record-coverage hypothesis	false	103	0.242494	0.413395	0.990762	genes/SYNGAP1.html
@@ -4976,7 +4976,7 @@ SYT1	ENST00000261205.9	21	Compact downstream-CDS record-coverage hypothesis	fals
 SYT14	ENST00000367019.6	2	Low-record-burden interpretation-limited	true	43	0.500000	0.500000	1.000000	genes/SYT14.html
 SYT2	ENST00000367268.5	17	Low-record-burden interpretation-limited	true	43	0.294118	0.764706	1.000000	genes/SYT2.html
 SYTL5	ENST00000297875.7	1	Low-record-burden interpretation-limited	true	91	0.000000	0.000000	0.000000	genes/SYTL5.html
-SZT2	ENST00000634258.3	188	Large-payload / donor-burden stress	false	421	0.042553	0.111702	1.000000	genes/SZT2.html
+SZT2	ENST00000634258.3	188	Large-payload / donor/payload-burden caveat	false	421	0.042553	0.111702	1.000000	genes/SZT2.html
 TAB2	ENST00000637181.2	77	Compact downstream-CDS record-coverage hypothesis	false	31	0.857143	1.000000	1.000000	genes/TAB2.html
 TAC3	ENST00000458521.7	4	Low-record-burden interpretation-limited	true	30	0.500000	1.000000	1.000000	genes/TAC3.html
 TACO1	ENST00000258975.7	16	Low-record-burden interpretation-limited	true	19	0.500000	1.000000	0.625000	genes/TACO1.html
@@ -5304,7 +5304,7 @@ TRIM37	ENST00000262294.12	113	Compact downstream-CDS record-coverage hypothesis	
 TRIM63	ENST00000374272.4	5	Low-record-burden interpretation-limited	true	43	0.200000	0.800000	1.000000	genes/TRIM63.html
 TRIM71	ENST00000383763.6	7	Low-record-burden interpretation-limited	true	13	0.571429	1.000000	0.571429	genes/TRIM71.html
 TRIM8	ENST00000643721.2	20	Compact downstream-CDS record-coverage hypothesis	false	25	1.000000	1.000000	1.000000	genes/TRIM8.html
-TRIO	ENST00000344204.9	175	Large-payload / donor-burden stress	false	331	0.165714	0.222857	0.994286	genes/TRIO.html
+TRIO	ENST00000344204.9	175	Large-payload / donor/payload-burden caveat	false	331	0.165714	0.222857	0.994286	genes/TRIO.html
 TRIOBP	ENST00000644935.1	100	Downstream-CDS high-coverage with context burden	false	132	0.640000	0.870000	1.000000	genes/TRIOBP.html
 TRIP11	ENST00000267622.8	87	Downstream-CDS high-coverage with context burden	false	115	0.540230	0.678161	0.988506	genes/TRIP11.html
 TRIP12	ENST00000675903.1	98	Downstream-CDS high-coverage with context burden	false	241	0.081633	0.234694	1.000000	genes/TRIP12.html
@@ -5333,7 +5333,7 @@ TRPV3	ENST00000576742.6	10	Low-record-burden interpretation-limited	true	97	0.70
 TRPV4	ENST00000261740.7	69	Compact downstream-CDS record-coverage hypothesis	false	85	0.188406	0.463768	1.000000	genes/TRPV4.html
 TRPV5	ENST00000265310.6	1	Low-record-burden interpretation-limited	true	79	1.000000	1.000000	1.000000	genes/TRPV5.html
 TRPV6	ENST00000359396.9	24	Compact downstream-CDS record-coverage hypothesis	false	79	0.125000	0.500000	0.916667	genes/TRPV6.html
-TRRAP	ENST00000456197.2	31	Large-payload / donor-burden stress	false	427	0.193548	0.387097	1.000000	genes/TRRAP.html
+TRRAP	ENST00000456197.2	31	Large-payload / donor/payload-burden caveat	false	427	0.193548	0.387097	1.000000	genes/TRRAP.html
 TSC1	ENST00000298552.9	739	Tumor-predisposition control/caution	false	127	0.173207	0.389716	1.000000	genes/TSC1.html
 TSC2	ENST00000219476.9	1411	Tumor-predisposition control/caution	false	241	0.092133	0.220411	1.000000	genes/TSC2.html
 TSEN15	ENST00000645668.2	2	Low-record-burden interpretation-limited	true	19	0.500000	1.000000	1.000000	genes/TSEN15.html
@@ -5368,7 +5368,7 @@ TTC8	ENST00000380656.7	76	Compact downstream-CDS record-coverage hypothesis	fals
 TTI1	ENST00000373447.8	9	Low-record-burden interpretation-limited	true	37	0.444444	1.000000	1.000000	genes/TTI1.html
 TTI2	ENST00000431156.7	8	Low-record-burden interpretation-limited	true	37	0.375000	0.875000	1.000000	genes/TTI2.html
 TTLL5	ENST00000298832.14	98	Compact downstream-CDS record-coverage hypothesis	false	181	0.081633	0.255102	1.000000	genes/TTLL5.html
-TTN	ENST00000589042.5	5807	Large-payload / donor-burden stress	false	2167	0.205097	0.234200	1.000000	genes/TTN.html
+TTN	ENST00000589042.5	5807	Large-payload / donor/payload-burden caveat	false	2167	0.205097	0.234200	1.000000	genes/TTN.html
 TTPA	ENST00000260116.5	91	Compact local exon/block record cluster	false	19	0.318681	1.000000	0.714286	genes/TTPA.html
 TTR	ENST00000237014.8	133	Compact downstream-CDS record-coverage hypothesis	false	13	0.496241	1.000000	1.000000	genes/TTR.html
 TUB	ENST00000299506.3	12	Low-record-burden interpretation-limited	true	61	0.250000	0.666667	0.916667	genes/TUB.html
@@ -5464,7 +5464,7 @@ UNC13D	ENST00000207549.9	192	Compact downstream-CDS record-coverage hypothesis	f
 UNC45A	ENST00000418476.2	12	Low-record-burden interpretation-limited	true	109	0.166667	0.333333	1.000000	genes/UNC45A.html
 UNC45B	ENST00000394570.7	6	Low-record-burden interpretation-limited	true	109	0.333333	0.666667	1.000000	genes/UNC45B.html
 UNC79	ENST00000695012.1	14	Low-record-burden interpretation-limited	true	301	0.142857	0.285714	1.000000	genes/UNC79.html
-UNC80	ENST00000673920.1	147	Large-payload / donor-burden stress	false	379	0.040816	0.142857	1.000000	genes/UNC80.html
+UNC80	ENST00000673920.1	147	Large-payload / donor/payload-burden caveat	false	379	0.040816	0.142857	1.000000	genes/UNC80.html
 UNC93B1	ENST00000227471.7	14	Low-record-burden interpretation-limited	true	55	0.142857	0.500000	1.000000	genes/UNC93B1.html
 UNG	ENST00000242576.7	23	Compact downstream-CDS record-coverage hypothesis	false	31	0.260870	0.913043	0.956522	genes/UNG.html
 UPB1	ENST00000326010.10	21	Compact downstream-CDS record-coverage hypothesis	false	49	0.190476	0.571429	0.904762	genes/UPB1.html
@@ -5485,7 +5485,7 @@ UROS	ENST00000368797.10	30	Compact downstream-CDS record-coverage hypothesis	fal
 USB1	ENST00000219281.8	28	Compact downstream-CDS record-coverage hypothesis	false	31	0.250000	0.928571	0.928571	genes/USB1.html
 USH1C	ENST00000005226.12	199	Compact downstream-CDS record-coverage hypothesis	false	151	0.085427	0.296482	0.979899	genes/USH1C.html
 USH1G	ENST00000614341.5	61	Compact downstream-CDS record-coverage hypothesis	false	8	0.836066	0.983607	0.868852	genes/USH1G.html
-USH2A	ENST00000307340.8	2100	Large-payload / donor-burden stress	false	421	0.101905	0.175238	1.000000	genes/USH2A.html
+USH2A	ENST00000307340.8	2100	Large-payload / donor/payload-burden caveat	false	421	0.101905	0.175238	1.000000	genes/USH2A.html
 USP11	ENST00000377107.7	2	Low-record-burden interpretation-limited	true	115	0.500000	0.500000	1.000000	genes/USP11.html
 USP14	ENST00000261601.8	1	Low-record-burden interpretation-limited	true	85	1.000000	1.000000	1.000000	genes/USP14.html
 USP18	ENST00000215794.8	4	Low-record-burden interpretation-limited	true	55	0.500000	1.000000	1.000000	genes/USP18.html
@@ -5532,10 +5532,10 @@ VMA12	ENST00000292114.8	7	Low-record-burden interpretation-limited	true	25	0.857
 VMA21	ENST00000330374.7	8	Low-record-burden interpretation-limited	true	8	0.500000	0.625000	1.000000	genes/VMA21.html
 VMA22	ENST00000259229.7	5	Low-record-burden interpretation-limited	true	19	0.600000	1.000000	0.600000	genes/VMA22.html
 VPS11	ENST00000621676.5	3	Low-record-burden interpretation-limited	true	85	0.333333	0.333333	0.666667	genes/VPS11.html
-VPS13A	ENST00000360280.8	494	Large-payload / donor-burden stress	false	421	0.050607	0.121457	0.983806	genes/VPS13A.html
-VPS13B	ENST00000357162.7	996	Large-payload / donor-burden stress	false	361	0.051205	0.138554	1.000000	genes/VPS13B.html
-VPS13C	ENST00000644861.2	88	Large-payload / donor-burden stress	false	499	0.056818	0.159091	1.000000	genes/VPS13C.html
-VPS13D	ENST00000620676.6	76	Large-payload / donor-burden stress	false	409	0.131579	0.236842	1.000000	genes/VPS13D.html
+VPS13A	ENST00000360280.8	494	Large-payload / donor/payload-burden caveat	false	421	0.050607	0.121457	0.983806	genes/VPS13A.html
+VPS13B	ENST00000357162.7	996	Large-payload / donor/payload-burden caveat	false	361	0.051205	0.138554	1.000000	genes/VPS13B.html
+VPS13C	ENST00000644861.2	88	Large-payload / donor/payload-burden caveat	false	499	0.056818	0.159091	1.000000	genes/VPS13C.html
+VPS13D	ENST00000620676.6	76	Large-payload / donor/payload-burden caveat	false	409	0.131579	0.236842	1.000000	genes/VPS13D.html
 VPS16	ENST00000380445.8	21	Compact downstream-CDS record-coverage hypothesis	false	133	0.095238	0.333333	1.000000	genes/VPS16.html
 VPS25	ENST00000253794.7	1	Low-record-burden interpretation-limited	true	25	1.000000	1.000000	1.000000	genes/VPS25.html
 VPS26C	ENST00000309117.11	1	Low-record-burden interpretation-limited	true	37	1.000000	1.000000	1.000000	genes/VPS26C.html
@@ -5560,7 +5560,7 @@ VWA5B2	ENST00000691901.1	1	Low-record-burden interpretation-limited	true	109	0.0
 VWA8	ENST00000379310.8	3	Low-record-burden interpretation-limited	true	259	0.333333	0.666667	1.000000	genes/VWA8.html
 VWCE	ENST00000335613.10	1	Low-record-burden interpretation-limited	true	109	1.000000	1.000000	1.000000	genes/VWCE.html
 VWDE	ENST00000275358.8	1	Low-record-burden interpretation-limited	true	163	0.000000	0.000000	1.000000	genes/VWDE.html
-VWF	ENST00000261405.10	454	Large-payload / donor-burden stress	false	301	0.290749	0.378855	1.000000	genes/VWF.html
+VWF	ENST00000261405.10	454	Large-payload / donor/payload-burden caveat	false	301	0.290749	0.378855	1.000000	genes/VWF.html
 WAC	ENST00000354911.9	112	Compact downstream-CDS record-coverage hypothesis	false	73	0.116071	0.446429	0.973214	genes/WAC.html
 WARS1	ENST00000392882.7	4	Low-record-burden interpretation-limited	true	55	0.250000	0.750000	1.000000	genes/WARS1.html
 WARS2	ENST00000235521.5	15	Low-record-burden interpretation-limited	true	25	0.400000	0.933333	0.933333	genes/WARS2.html
@@ -5571,7 +5571,7 @@ WASHC5	ENST00000318410.12	42	Compact downstream-CDS record-coverage hypothesis	f
 WBP11	ENST00000261167.7	22	Compact downstream-CDS record-coverage hypothesis	false	61	0.227273	0.818182	1.000000	genes/WBP11.html
 WBP2	ENST00000254806.8	1	Low-record-burden interpretation-limited	true	37	1.000000	1.000000	1.000000	genes/WBP2.html
 WBP4	ENST00000379487.5	5	Low-record-burden interpretation-limited	true	49	0.200000	0.800000	1.000000	genes/WBP4.html
-WDFY3	ENST00000295888.9	84	Large-payload / donor-burden stress	false	397	0.059524	0.142857	1.000000	genes/WDFY3.html
+WDFY3	ENST00000295888.9	84	Large-payload / donor/payload-burden caveat	false	397	0.059524	0.142857	1.000000	genes/WDFY3.html
 WDPCP	ENST00000272321.12	50	Compact downstream-CDS record-coverage hypothesis	false	97	0.200000	0.520000	0.960000	genes/WDPCP.html
 WDR1	ENST00000499869.7	8	Low-record-burden interpretation-limited	true	79	0.250000	0.625000	1.000000	genes/WDR1.html
 WDR11	ENST00000263461.11	16	Low-record-burden interpretation-limited	true	163	0.125000	0.375000	1.000000	genes/WDR11.html

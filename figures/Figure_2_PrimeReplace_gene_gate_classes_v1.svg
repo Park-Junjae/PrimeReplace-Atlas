@@ -24,7 +24,7 @@
 <rect x="550.0" y="554.0" width="650.0" height="34.0" rx="4.0" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.0"/>
 <rect x="550.0" y="554.0" width="71.0" height="34.0" rx="4.0" fill="#2f5f9f" stroke="#2f5f9f" stroke-width="1.0"/>
 <text x="633.0" y="577.0" class="label" text-anchor="start">188</text>
-<text x="120.0" y="648.0" class="label" text-anchor="start">Large-payload / donor-burden stress</text>
+<text x="120.0" y="648.0" class="label" text-anchor="start">Large-payload / donor/payload-burden caveat</text>
 <rect x="550.0" y="626.0" width="650.0" height="34.0" rx="4.0" fill="#f4f7fa" stroke="#cbd5df" stroke-width="1.0"/>
 <rect x="550.0" y="626.0" width="34.0" height="34.0" rx="4.0" fill="#2f5f9f" stroke="#2f5f9f" stroke-width="1.0"/>
 <text x="596.0" y="649.0" class="label" text-anchor="start">90</text>
