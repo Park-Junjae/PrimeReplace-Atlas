@@ -112,6 +112,24 @@ def collect_files() -> list[Path]:
         files.extend(ROOT.glob(pat))
     return sorted({p for p in files if p.is_file()})
 
+
+def check_local_links():
+    rows = []
+    import re
+    for html_path in list((ROOT / "docs").glob("*.html")) + list((ROOT / "docs" / "genes").glob("*.html"))[:25]:
+        text = html_path.read_text(encoding="utf-8", errors="replace")
+        relbase = html_path.parent
+        for href in re.findall(r'href="([^"]*)"', text):
+            if not href or href in {"#", "downloads/"}:
+                rows.append({"file": str(html_path.relative_to(ROOT)), "href": href, "status": "empty_or_broken_links"})
+                continue
+            if href.startswith(("http://", "https://", "mailto:")):
+                continue
+            target = (relbase / href.split("#")[0]).resolve()
+            if href.split("#")[0] and not target.exists():
+                rows.append({"file": str(html_path.relative_to(ROOT)), "href": href, "status": "missing_local_target"})
+    return rows
+
 def main() -> int:
     validation = ROOT / "validation"
     validation.mkdir(exist_ok=True)
@@ -180,6 +198,21 @@ def main() -> int:
         "status": "PASS" if not audit_rows else "FAIL",
         "detail": f"review_hits={len(audit_rows)}",
     })
+
+    link_rows = check_local_links()
+    checks.append({
+        "check": "local_link_audit",
+        "item": "docs_html_links",
+        "status": "PASS" if not link_rows else "FAIL",
+        "detail": f"link_hits={len(link_rows)}",
+    })
+    if link_rows:
+        with (validation / "local_link_audit_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
+            import csv
+            writer = csv.DictWriter(handle, fieldnames=["file", "href", "status"], delimiter="\t")
+            writer.writeheader()
+            for row in link_rows:
+                writer.writerow(row)
 
     summary = {
         "release": "1.0.0",

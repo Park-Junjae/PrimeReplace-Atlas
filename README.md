@@ -2,13 +2,9 @@
 
 PrimeReplace Atlas maps ClinVar pathogenic/likely pathogenic variants onto MANE/GENCODE transcript structures to show how disease-associated variant burden is distributed across exons, exon blocks, and coding-payload units.
 
-It is designed to help researchers triage human disease genes for large-fragment genome-writing hypotheses, including local exon/block replacement and coding-payload replacement architectures.
+It is designed to help researchers review human disease genes for large-fragment genome-writing hypotheses, including local exon/block replacement and coding-payload replacement architectures.
 
 The atlas does not predict editing efficiency, safety, clinical efficacy, or patient coverage; it provides a pre-implementation target-architecture map.
-
-**Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
-**Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
-**Zenodo archive:** https://doi.org/10.5281/zenodo.20174922
 
 ---
 
@@ -138,9 +134,9 @@ The current release includes:
 - **Architecture classes:** `architecture_classes.html`
 - **Condition facets:** `condition_facets.html`
 - **Methods:** `methods.html`
-- **Glossary:** `glossary.html`
 - **Limitations:** `limitations.html`
 - **Citation:** `citations.html`
+- **Glossary:** `glossary.html`
 - **Downloads:** `downloads.html`
 
 ---
@@ -158,8 +154,7 @@ The browser provides source tables and validation-linked summaries, including:
 - `gene_condition_record_architecture_recovered_v1.tsv`
 - `gene_condition_unit_coverage_recovered_v1.tsv`
 - `condition_architecture_class_summary_recovered_v1.tsv`
-- `condition_layer_recovered_readiness_v1.tsv`
-- `condition_facet_representative_examples_v1.tsv`
+- - `condition_facet_representative_examples_v1.tsv`
 
 Large archival payloads, validation manifests, checksums, and release bundles are available through the Zenodo archive.
 
