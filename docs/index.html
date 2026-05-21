@@ -2,43 +2,87 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Cache-Control" content="no-store">
 <title>Overview · PrimeReplace Atlas</title>
 <link rel="stylesheet" href="assets/style.css?v=release-1.0.0">
 </head>
 <body>
-<nav class="topnav"><div class="brand">PrimeReplace Atlas</div><div class="links">
+<nav class="topnav">
+  <div class="brand">PrimeReplace Atlas</div>
+  <div class="links">
     <a href="index.html">Overview</a>
     <a href="start_here.html">Start here</a>
     <a href="gene_search.html">Gene search</a>
     <a href="all_gene_index.html">All genes</a>
+    <a href="opportunity_units.html">Units</a>
+    <a href="architecture_classes.html">Classes</a>
     <a href="condition_facets.html">Condition facets</a>
     <a href="methods.html">Methods</a>
     <a href="limitations.html">Limitations</a>
     <a href="citations.html">Citation</a>
     <a href="downloads.html">Downloads</a>
     <a href="glossary.html">Glossary</a>
-  </div></nav>
+  </div>
+</nav>
+
 <main class="container">
 
 <section class="hero">
-<h1>PrimeReplace Atlas Browser</h1>
+  <h1>PrimeReplace Atlas Browser</h1>
 
+  <p class="lead">
+    PrimeReplace Atlas maps ClinVar pathogenic/likely pathogenic records onto MANE/GENCODE transcript structures to show how disease-associated variant burden is distributed across exons, exon blocks, and coding-payload units.
+  </p>
 
-<p>
-PrimeReplace Atlas maps ClinVar pathogenic/likely pathogenic records onto MANE/GENCODE transcript structures to show how disease-associated variant burden is distributed across exons, exon blocks, and coding-payload units.
-</p>
-<p>
-The atlas supports pre-implementation target-architecture review for large-fragment genome-writing hypotheses. It reports record support, transcript-unit type, record-level coverage, payload/context burden, architecture labels, and condition-associated record facets.
-</p>
-<h3>Search a gene</h3><p>Open a gene page and read its class label, record coverage, payload summary, and concise interpretation limits.</p><p><a href="gene_search.html">Gene search →</a></p></div>
-<div class="panel"><h3>Read record coverage carefully</h3><p>Coverage is a fraction of ClinVar P/LP records mapped to a gene. It is not patient coverage.</p><p><a href="glossary.html">Glossary →</a></p></div>
-<div class="panel"><h3>Check the unit model</h3><p>Single exon, adjacent exon block, and downstream-CDS hypotheses have different assumptions.</p><p><a href="opportunity_units.html">Opportunity units →</a></p></div>
-</div>
+  <p>
+    The atlas supports pre-implementation target-architecture review for large-fragment genome-writing hypotheses. It reports record support, transcript-unit type, record-level coverage, payload/context burden, architecture labels, and condition-associated record facets.
+  </p>
+</section>
+
+<section class="kpi-grid">
+  <div class="kpi"><strong>5,738</strong><span>all-mapped genes</span></div>
+  <div class="kpi"><strong>437,301</strong><span>transcript-unit opportunity rows</span></div>
+  <div class="kpi"><strong>3,459</strong><span>low-record-burden genes</span></div>
+  <div class="kpi"><strong>2,279</strong><span>architecture-interpretable genes</span></div>
+</section>
+
+<section class="grid">
+  <div class="panel">
+    <h3>Search a gene</h3>
+    <p>Open a gene page and read its architecture label, record coverage, payload summary, and interpretation limits.</p>
+    <p><a class="button" href="gene_search.html">Gene search →</a></p>
+  </div>
+
+  <div class="panel">
+    <h3>Start with a guided route</h3>
+    <p>Use the guided workflow to move from a gene query to architecture labels, unit coverage, condition facets, and source tables.</p>
+    <p><a class="button" href="start_here.html">Start here →</a></p>
+  </div>
+
+  <div class="panel">
+    <h3>Review condition facets</h3>
+    <p>Inspect ClinVar condition-associated record groups where condition-level architecture summaries are available.</p>
+    <p><a class="button" href="condition_facets.html">Condition facets →</a></p>
+  </div>
+
+  <div class="panel">
+    <h3>Download release tables</h3>
+    <p>Use release tables to trace gene-level summaries, condition-associated records, and validation outputs.</p>
+    <p><a class="button" href="downloads.html">Downloads →</a></p>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>How to read the atlas</h2>
+  <p>
+    Record coverage is the fraction of ClinVar P/LP records mapped to a gene or condition-associated record group. It is not patient coverage.
+  </p>
+  <p>
+    Architecture labels summarize record organization across transcript units. They are not editing-efficiency, safety, clinical-efficacy, or final implementation-mode predictions.
+  </p>
+</section>
+
+<p class="note">PrimeReplace Atlas Browser release 1.0.0.</p>
 
 </main>
-<footer class="footer">PrimeReplace Atlas Browser release 1.0.0. Record coverage is not patient coverage.</footer>
-<script src="assets/browser.js?v=release-1.0.0"></script>
 </body>
 </html>
