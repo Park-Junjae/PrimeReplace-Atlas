@@ -8,7 +8,11 @@ The atlas does not predict editing efficiency, safety, clinical efficacy, or pat
 
 **Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
 **Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
-**Zenodo archive:** https://doi.org/10.5281/zenodo.20338345
+**Zenodo archive:** https://doi.org/10.5281/zenodo.20338345  
+**Current release:** v1.0.1, 2026-05-22  
+**Release notes:** [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md)  
+**Data dictionary:** [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md)  
+**Validation summary:** [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json)
 
 ---
 
@@ -37,6 +41,16 @@ The core output is an architecture map, not a yes/no feasibility call.
 
 ---
 
+## Why this is different
+
+PrimeReplace Atlas is not another source variant catalog. ClinVar, MANE, and GENCODE remain the upstream public resources; PrimeReplace Atlas adds a derived transcript-unit architecture layer on top of them.
+
+Most public variant resources answer what variants or annotations exist for a gene. PrimeReplace Atlas asks how disease-associated ClinVar P/LP records are organized relative to replacement-scale transcript units, and whether apparent record coverage is local, boundary-driven, payload-burdened, sparse, tumor-predisposition-associated, or mechanism-complex.
+
+That derived architecture layer is the main novelty: it makes gene- and condition-level pathogenic-record organization reviewable before any experimental implementation, editing modality choice, construct design, or guide design.
+
+---
+
 ## Use it to ask
 
 Use PrimeReplace Atlas to ask questions such as:
@@ -55,6 +69,8 @@ Use PrimeReplace Atlas to ask questions such as:
 Start here:
 
 https://best916116-crypto.github.io/PrimeReplace-Atlas/
+
+The browser is freely available without login, registration, or password protection. It is a static public site, so the same release can be reviewed through GitHub Pages, the GitHub repository, or the archived Zenodo bundles.
 
 Suggested first-use workflow:
 
@@ -118,7 +134,7 @@ PrimeReplace Atlas is a pre-implementation architecture resource for organizing 
 
 ## Data release
 
-The current release includes:
+The current public release is v1.0.1. The biological table baseline is the v1.0.0 static-browser payload; v1.0.1 aligns citation and archival metadata for the deployed browser without changing the count denominators below.
 
 | Layer | Count |
 |---|---:|
@@ -133,6 +149,31 @@ The current release includes:
 | High-support condition-associated record groups | 3,389 |
 | High-support condition groups with recovered unit coverage | 1,278 |
 | Condition-unit coverage rows | 160,125 |
+
+---
+
+## Validation and reproducibility
+
+The release includes public validation artifacts so users can inspect the files, counts, and claim-boundary checks supporting the browser.
+
+| Artifact | Purpose |
+|---|---|
+| [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Machine-readable release check summary |
+| [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Tabular release check summary |
+| [validation/checksum_manifest_v1.0.0.tsv](validation/checksum_manifest_v1.0.0.tsv) | Checksums for release files |
+| [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Public table inventory |
+| [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Field-level data dictionary |
+| [validation/public_language_audit_v1.0.0.tsv](validation/public_language_audit_v1.0.0.tsv) | Public-language and claim-boundary audit |
+
+The repository contains derived public tables and static browser pages. Large archival payloads, validation bundles, and checksums are preserved through Zenodo.
+
+---
+
+## Public data and maintenance
+
+PrimeReplace Atlas contains public source-derived records and derived transcript-architecture summaries. It does not contain user-submitted data, protected individual-level human subject data, or private clinical records.
+
+The public browser is intended to be maintained at its current URL for at least five years, while immutable release snapshots are archived through Zenodo DOI-versioned records. Future releases should remain versioned through GitHub and Zenodo when the upstream ClinVar/MANE/GENCODE resource stack, data schema, browser, or claim-boundary audit changes.
 
 ---
 
