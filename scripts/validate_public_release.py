@@ -140,10 +140,6 @@ GENERATED_VALIDATION = {
     PUBLIC_RELEASE_TSV,
     PUBLIC_RELEASE_JSON,
     CHECKSUM_MANIFEST,
-    "public_language_audit_v1.0.0.tsv",
-    "public_release_checks_v1.0.0.tsv",
-    "public_release_checks_v1.0.0.json",
-    "checksum_manifest_v1.0.0.tsv",
 }
 
 
