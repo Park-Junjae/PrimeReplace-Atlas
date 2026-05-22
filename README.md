@@ -180,12 +180,11 @@ The release includes public validation artifacts so users can inspect the files,
 |---|---|
 | [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Current machine-readable v1.0.1 release check summary |
 | [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Current tabular v1.0.1 release check summary |
-| [validation/checksum_manifest_v1.0.1.tsv](validation/checksum_manifest_v1.0.1.tsv) | Current v1.0.1 checksum manifest |
 | [validation/public_language_audit_v1.0.1.tsv](validation/public_language_audit_v1.0.1.tsv) | Current v1.0.1 public-language, local-link, and DOI-lock audit |
 | [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Baseline public table inventory retained in v1.0.1 |
 | [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Baseline field-level data dictionary retained in v1.0.1 |
 
-The repository contains derived public tables and static browser pages. Large archival payloads, validation bundles, and checksums are preserved through Zenodo.
+The validator also writes `validation/checksum_manifest_v1.0.1.tsv` during local release checks. Full checksum manifests, larger validation bundles, and archival payloads are preserved through the Zenodo archive.
 
 ---
 
@@ -285,7 +284,7 @@ scripts/
   Source scripts used to generate and validate the release
 
 validation/
-  Current validation summaries and baseline/prior-release provenance artifacts
+  Current v1.0.1 release summaries and public-language audit output
 ```
 
 ---
