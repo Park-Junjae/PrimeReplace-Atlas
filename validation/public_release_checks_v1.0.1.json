@@ -1,6 +1,6 @@
 {
   "release": "1.0.1",
-  "timestamp_utc": "2026-05-22T05:54:54Z",
+  "timestamp_utc": "2026-05-22T09:10:27.233626+00:00",
   "passed": true,
   "counts": {
     "PASS": 19,
@@ -11,16 +11,5 @@
   "zenodo_doi": "10.5281/zenodo.20338345",
   "zenodo_concept_doi": "10.5281/zenodo.20174921",
   "previous_release_doi": "10.5281/zenodo.20174922",
-  "public_language_review_hits": 0,
-  "current_release_checks": [
-    "validation/public_release_checks_v1.0.1.json",
-    "validation/public_release_checks_v1.0.1.tsv"
-  ],
-  "retained_baseline_artifacts": [
-    "validation/checksum_manifest_v1.0.0.tsv",
-    "validation/public_language_audit_v1.0.0.tsv",
-    "reports/table_inventory_v1.0.0.tsv",
-    "reports/data_dictionary_v1.0.0.md"
-  ],
-  "note": "v1.0.1 aligns citation and archival metadata for the deployed browser payload; static browser data filenames and v1.0.0-named baseline artifacts are retained as prior-release provenance."
+  "public_language_review_hits": 0
 }
