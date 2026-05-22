@@ -1,0 +1,15 @@
+{
+  "release": "1.0.1",
+  "timestamp_utc": "2026-05-22T05:54:54Z",
+  "passed": true,
+  "counts": {
+    "PASS": 19,
+    "FAIL": 0
+  },
+  "browser_url": "https://best916116-crypto.github.io/PrimeReplace-Atlas/",
+  "repository_url": "https://github.com/best916116-crypto/PrimeReplace-Atlas",
+  "zenodo_doi": "10.5281/zenodo.20338345",
+  "zenodo_concept_doi": "10.5281/zenodo.20174921",
+  "public_language_review_hits": 0,
+  "note": "v1.0.1 aligns citation and archival metadata for the deployed browser payload; static browser data filenames retain the release_1_0_0 baseline naming."
+}
