@@ -2,9 +2,9 @@
 
 PrimeReplace Atlas maps ClinVar pathogenic/likely pathogenic variants onto MANE/GENCODE transcript structures to show how disease-associated variant burden is distributed across exons, exon blocks, and coding-payload units.
 
-It is designed to help researchers review human disease genes for large-fragment genome-writing hypotheses, including local exon/block replacement and coding-payload replacement architectures.
+It provides a pre-implementation architecture layer for evaluating how public pathogenic variant records are distributed across transcript units relevant to large-fragment genome-writing hypotheses.
 
-The atlas does not predict editing efficiency, safety, clinical efficacy, or patient coverage; it provides a pre-implementation target-architecture map.
+The atlas does not predict editing efficiency, safety, therapeutic efficacy, or patient coverage; it provides a pre-implementation target-architecture map.
 
 **Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
 **Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
@@ -152,18 +152,32 @@ The current public release is v1.0.1. The biological table baseline is the v1.0.
 
 ---
 
+## DOI and version chain
+
+PrimeReplace Atlas uses Zenodo DOI-versioned releases.
+
+| DOI type | DOI | Meaning |
+|---|---|---|
+| Concept DOI | https://doi.org/10.5281/zenodo.20174921 | Persistent DOI for the PrimeReplace Atlas release series |
+| Current release DOI | https://doi.org/10.5281/zenodo.20338345 | v1.0.1 public release |
+| Previous release DOI | https://doi.org/10.5281/zenodo.20174922 | v1.0.0 public release |
+
+The current authoritative public release checks are the v1.0.1 files. v1.0.0-named checksum, dictionary, inventory, and audit files are retained as baseline static-browser payload and prior-release provenance artifacts.
+
+---
+
 ## Validation and reproducibility
 
 The release includes public validation artifacts so users can inspect the files, counts, and claim-boundary checks supporting the browser.
 
 | Artifact | Purpose |
 |---|---|
-| [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Machine-readable release check summary |
-| [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Tabular release check summary |
-| [validation/checksum_manifest_v1.0.0.tsv](validation/checksum_manifest_v1.0.0.tsv) | Checksums for release files |
-| [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Public table inventory |
-| [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Field-level data dictionary |
-| [validation/public_language_audit_v1.0.0.tsv](validation/public_language_audit_v1.0.0.tsv) | Public-language and claim-boundary audit |
+| [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Current machine-readable v1.0.1 release check summary |
+| [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Current tabular v1.0.1 release check summary |
+| [validation/checksum_manifest_v1.0.0.tsv](validation/checksum_manifest_v1.0.0.tsv) | Baseline checksums for the v1.0.0 static-browser table payload retained in v1.0.1 |
+| [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Baseline public table inventory retained in v1.0.1 |
+| [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Baseline field-level data dictionary retained in v1.0.1 |
+| [validation/public_language_audit_v1.0.0.tsv](validation/public_language_audit_v1.0.0.tsv) | Baseline public-language and claim-boundary audit retained in v1.0.1 |
 
 The repository contains derived public tables and static browser pages. Large archival payloads, validation bundles, and checksums are preserved through Zenodo.
 
@@ -262,7 +276,7 @@ scripts/
   Source scripts used to generate and validate the release
 
 validation/
-  Validation summaries and release checks
+  Current validation summaries and baseline/prior-release provenance artifacts
 ```
 
 ---
