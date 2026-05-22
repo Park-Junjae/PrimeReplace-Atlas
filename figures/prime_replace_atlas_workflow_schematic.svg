@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">PrimeReplace Atlas workflow schematic</title>
+  <desc id="desc">A schematic showing public variant and transcript resources flowing into PrimeReplace Atlas transcript-unit mapping, architecture classes, browser outputs, and explicit claim boundaries.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f9fb; }
+      .panel { fill: #ffffff; stroke: #d7dee8; stroke-width: 2; }
+      .panel-blue { fill: #eef5ff; stroke: #9dbbe5; stroke-width: 2; }
+      .panel-teal { fill: #e9f7f6; stroke: #86c6c4; stroke-width: 2; }
+      .panel-amber { fill: #fff6e8; stroke: #e0b15f; stroke-width: 2; }
+      .panel-red { fill: #fff0ee; stroke: #d69a91; stroke-width: 2; }
+      .ink { fill: #1d2733; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+      .title { font-size: 36px; font-weight: 800; }
+      .subtitle { font-size: 20px; fill: #475569; }
+      .box-title { font-size: 21px; font-weight: 750; }
+      .box-text { font-size: 16px; fill: #334155; }
+      .small { font-size: 14px; fill: #5f6b7a; }
+      .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .boundary { stroke: #a33a2b; stroke-width: 2; stroke-dasharray: 8 7; fill: none; }
+      .badge { fill: #ffffff; stroke: #d7dee8; stroke-width: 1.5; }
+      .badge-text { font-size: 14px; fill: #334155; font-weight: 650; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="8" refX="11" refY="4" orient="auto">
+      <path d="M0,0 L12,4 L0,8 Z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="760" />
+
+  <text class="ink title" x="70" y="70">PrimeReplace Atlas workflow</text>
+  <text class="ink subtitle" x="70" y="104">Record-level target architecture for pre-implementation large-fragment genome-writing review</text>
+
+  <rect class="panel-blue" x="70" y="150" width="270" height="150" rx="16" />
+  <text class="ink box-title" x="95" y="190">Public source stack</text>
+  <text class="ink box-text" x="95" y="224">ClinVar P/LP records</text>
+  <text class="ink box-text" x="95" y="250">MANE Select anchors</text>
+  <text class="ink box-text" x="95" y="276">GENCODE transcript models</text>
+
+  <rect class="panel" x="70" y="350" width="270" height="150" rx="16" />
+  <text class="ink box-title" x="95" y="390">Frozen release inputs</text>
+  <text class="ink box-text" x="95" y="424">GRCh38 / GRCh38.p14</text>
+  <text class="ink box-text" x="95" y="450">ClinVar GRCh38 VCF</text>
+  <text class="ink box-text" x="95" y="476">Versioned transcript stack</text>
+
+  <rect class="panel-teal" x="430" y="205" width="330" height="240" rx="18" />
+  <text class="ink box-title" x="460" y="245">Transcript-unit mapping</text>
+  <text class="ink box-text" x="460" y="283">Map records onto MANE/GENCODE</text>
+  <text class="ink box-text" x="460" y="313">Enumerate single-exon units</text>
+  <text class="ink box-text" x="460" y="343">Enumerate adjacent exon blocks</text>
+  <text class="ink box-text" x="460" y="373">Summarize downstream-CDS units</text>
+  <text class="ink small" x="460" y="410">Record coverage is not patient coverage</text>
+
+  <rect class="panel-amber" x="850" y="130" width="360" height="260" rx="18" />
+  <text class="ink box-title" x="880" y="170">Architecture interpretation</text>
+  <rect class="badge" x="880" y="198" width="245" height="34" rx="17" />
+  <text class="ink badge-text" x="895" y="220">local exon / exon-block cluster</text>
+  <rect class="badge" x="880" y="244" width="275" height="34" rx="17" />
+  <text class="ink badge-text" x="895" y="266">boundary-CDS coverage hypothesis</text>
+  <rect class="badge" x="880" y="290" width="265" height="34" rx="17" />
+  <text class="ink badge-text" x="895" y="312">payload or context burden</text>
+  <rect class="badge" x="880" y="336" width="270" height="34" rx="17" />
+  <text class="ink badge-text" x="895" y="358">mechanism-complex limitation</text>
+
+  <rect class="panel" x="850" y="445" width="360" height="150" rx="18" />
+  <text class="ink box-title" x="880" y="485">Browser and release outputs</text>
+  <text class="ink box-text" x="880" y="519">Gene pages and condition facets</text>
+  <text class="ink box-text" x="880" y="545">Downloadable source tables</text>
+  <text class="ink box-text" x="880" y="571">Validation and checksum manifests</text>
+
+  <rect class="panel-red" x="70" y="585" width="1140" height="105" rx="18" />
+  <text class="ink box-title" x="95" y="625">Claim boundary</text>
+  <text class="ink box-text" x="95" y="657">Pre-implementation architecture resource only: not editing efficiency, not therapeutic efficacy, not safety, not patient coverage, not modality recommendation.</text>
+
+  <path class="arrow" d="M340 225 C380 225, 385 255, 430 285" />
+  <path class="arrow" d="M340 425 C390 425, 390 385, 430 365" />
+  <path class="arrow" d="M760 320 C800 320, 810 265, 850 260" />
+  <path class="arrow" d="M1030 390 L1030 445" />
+  <path class="arrow" d="M1030 595 C1030 625, 770 637, 660 637" />
+  <path class="boundary" d="M55 570 H1225 V710 H55 Z" />
+
+  <text class="ink small" x="70" y="735">PrimeReplace Atlas release 1.0.0 schematic. Denominators and labels describe public record architecture, not implementation feasibility.</text>
+</svg>
