@@ -43,7 +43,14 @@ The core output is an architecture map, not a yes/no feasibility call.
 
 ## Why this is different
 
-PrimeReplace Atlas is not another source variant catalog. ClinVar, MANE, and GENCODE remain the upstream public resources; PrimeReplace Atlas adds a derived transcript-unit architecture layer on top of them.
+PrimeReplace Atlas does not replace ClinVar, MANE, GENCODE, genome browsers, or editing-design tools. Instead, it adds a transcript-unit architecture layer between public disease-variant records and downstream genome-writing design.
+
+| Resource type | What it provides | What PrimeReplace Atlas adds |
+|---|---|---|
+| ClinVar | Pathogenic/likely pathogenic variant records | Gene- and condition-level transcript-unit burden architecture |
+| MANE / GENCODE | Transcript anchors and exon/CDS structures | Record-level coverage across exon, exon-block, and boundary-CDS units |
+| Genome browsers | Locus and transcript visualization | Precomputed architecture labels and payload/context caveats |
+| Editing-design tools | Modality-specific design parameters | Upstream pre-implementation architecture review |
 
 Most public variant resources answer what variants or annotations exist for a gene. PrimeReplace Atlas asks how disease-associated ClinVar P/LP records are organized relative to replacement-scale transcript units, and whether apparent record coverage is local, boundary-driven, payload-burdened, sparse, tumor-predisposition-associated, or mechanism-complex.
 
@@ -160,9 +167,8 @@ PrimeReplace Atlas uses Zenodo DOI-versioned releases.
 |---|---|---|
 | Concept DOI | https://doi.org/10.5281/zenodo.20174921 | Persistent DOI for the PrimeReplace Atlas release series |
 | Current release DOI | https://doi.org/10.5281/zenodo.20338345 | v1.0.1 public release |
-| Previous release DOI | https://doi.org/10.5281/zenodo.20174922 | v1.0.0 public release |
 
-The current authoritative public release checks are the v1.0.1 files. v1.0.0-named checksum, dictionary, inventory, and audit files are retained as baseline static-browser payload and prior-release provenance artifacts.
+The current authoritative public release checks are the v1.0.1 files. v1.0.0-named dictionary and inventory files are retained as baseline static-browser payload and prior-release provenance artifacts. Previous release DOI details are recorded in [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md).
 
 ---
 
@@ -174,10 +180,10 @@ The release includes public validation artifacts so users can inspect the files,
 |---|---|
 | [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Current machine-readable v1.0.1 release check summary |
 | [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Current tabular v1.0.1 release check summary |
-| [validation/checksum_manifest_v1.0.0.tsv](validation/checksum_manifest_v1.0.0.tsv) | Baseline checksums for the v1.0.0 static-browser table payload retained in v1.0.1 |
+| [validation/checksum_manifest_v1.0.1.tsv](validation/checksum_manifest_v1.0.1.tsv) | Current v1.0.1 checksum manifest |
+| [validation/public_language_audit_v1.0.1.tsv](validation/public_language_audit_v1.0.1.tsv) | Current v1.0.1 public-language, local-link, and DOI-lock audit |
 | [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Baseline public table inventory retained in v1.0.1 |
 | [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Baseline field-level data dictionary retained in v1.0.1 |
-| [validation/public_language_audit_v1.0.0.tsv](validation/public_language_audit_v1.0.0.tsv) | Baseline public-language and claim-boundary audit retained in v1.0.1 |
 
 The repository contains derived public tables and static browser pages. Large archival payloads, validation bundles, and checksums are preserved through Zenodo.
 
@@ -271,6 +277,9 @@ docs/
 
 figures/
   Public release figures and browser-supporting visual assets
+
+reports/
+  Release notes, data dictionary, table inventory, and reviewer-facing release documentation
 
 scripts/
   Source scripts used to generate and validate the release
