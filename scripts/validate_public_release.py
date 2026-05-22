@@ -4,6 +4,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import csv
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -130,6 +131,54 @@ def check_local_links():
                 rows.append({"file": str(html_path.relative_to(ROOT)), "href": href, "status": "missing_local_target"})
     return rows
 
+
+def check_local_links() -> list[dict]:
+    import re
+    from urllib.parse import urldefrag
+    rows = []
+    html_files = sorted(list((ROOT / "docs").glob("*.html")) + list((ROOT / "docs" / "genes").glob("*.html")))
+
+    href_pattern = re.compile(r'<a\s+[^>]*href=["\']([^"\']*)["\'][^>]*>(.*?)</a>', re.I | re.S)
+
+    for html in html_files:
+        text = html.read_text(encoding="utf-8", errors="replace")
+        for href, label in href_pattern.findall(text):
+            label_text = re.sub(r"<.*?>", "", label).strip()
+
+            if not href.strip():
+                rows.append({
+                    "file": str(html.relative_to(ROOT)),
+                    "pattern": "empty_href",
+                    "status": "REVIEW",
+                    "context": href,
+                })
+                continue
+
+            if not label_text and not href.startswith(("mailto:", "http://", "https://")):
+                rows.append({
+                    "file": str(html.relative_to(ROOT)),
+                    "pattern": "empty_link_text",
+                    "status": "REVIEW",
+                    "context": href,
+                })
+
+            if href.startswith(("http://", "https://", "mailto:")):
+                continue
+
+            href_no_fragment, _ = urldefrag(href)
+            if not href_no_fragment:
+                continue
+
+            target = (html.parent / href_no_fragment).resolve()
+            if not target.exists():
+                rows.append({
+                    "file": str(html.relative_to(ROOT)),
+                    "pattern": "missing_local_link",
+                    "status": "REVIEW",
+                    "context": href,
+                })
+    return rows
+
 def main() -> int:
     validation = ROOT / "validation"
     validation.mkdir(exist_ok=True)
@@ -172,6 +221,8 @@ def main() -> int:
                     "context": text[max(0, m.start()-80):m.end()+160].replace("\n", " "),
                 })
 
+    audit_rows.extend(check_local_links())
+
     with (validation / "public_language_audit_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=["file", "pattern", "status", "context"], delimiter="\t")
         writer.writeheader()
@@ -208,7 +259,6 @@ def main() -> int:
     })
     if link_rows:
         with (validation / "local_link_audit_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
-            import csv
             writer = csv.DictWriter(handle, fieldnames=["file", "href", "status"], delimiter="\t")
             writer.writeheader()
             for row in link_rows:

@@ -154,7 +154,7 @@ The browser provides source tables and validation-linked summaries, including:
 - `gene_condition_record_architecture_recovered_v1.tsv`
 - `gene_condition_unit_coverage_recovered_v1.tsv`
 - `condition_architecture_class_summary_recovered_v1.tsv`
-- - `condition_facet_representative_examples_v1.tsv`
+- `condition_facet_representative_examples_v1.tsv`
 
 Large archival payloads, validation manifests, checksums, and release bundles are available through the Zenodo archive.
 
