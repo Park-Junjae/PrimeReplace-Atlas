@@ -45,6 +45,7 @@ SCAN = [
     "docs/downloads/*.tsv",
     "docs/data/*.json",
     "docs/data/*.tsv",
+    "data/**/*.tsv",
     "docs/assets/browser.js",
     "reports/*.md",
     "reports/*.tsv",
@@ -73,6 +74,8 @@ FORBIDDEN_TEXT = [
     r"public_label_v5",
     r"implantation_coverage",
     r"gene_index_v4",
+    r"best_downstream_CDS_implantation",
+    r"downstream_CDS_implantation",
     r"example_candidates",
     r"therapeutic candidate",
     r"wet shortlist",
@@ -92,6 +95,8 @@ FORBIDDEN_FILENAMES = [
     r"VERSION_CONDITION",
     r"presubmission",
     r"gene_index_v4",
+    r"best_downstream_CDS_implantation",
+    r"downstream_CDS_implantation",
     r"example_candidates",
 ]
 
