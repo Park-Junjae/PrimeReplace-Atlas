@@ -11,6 +11,19 @@ from urllib.parse import urldefrag
 
 ROOT = Path(__file__).resolve().parents[1]
 
+RELEASE = "1.0.1"
+ZENODO_RELEASE_DOI = "10.5281/zenodo.20338345"
+ZENODO_CONCEPT_DOI = "10.5281/zenodo.20174921"
+PREVIOUS_RELEASE_DOI = "10.5281/zenodo.20174922"
+
+PUBLIC_LANGUAGE_AUDIT = f"public_language_audit_v{RELEASE}.tsv"
+PUBLIC_RELEASE_JSON = f"public_release_checks_v{RELEASE}.json"
+PUBLIC_RELEASE_TSV = f"public_release_checks_v{RELEASE}.tsv"
+CHECKSUM_MANIFEST = f"checksum_manifest_v{RELEASE}.tsv"
+
+BROWSER_URL = "https://best916116-crypto.github.io/PrimeReplace-Atlas/"
+REPOSITORY_URL = "https://github.com/best916116-crypto/PrimeReplace-Atlas"
+
 REQUIRED = [
     "README.md",
     "LICENSE",
@@ -50,6 +63,28 @@ SCAN = [
     "reports/*.md",
     "reports/*.tsv",
     "figures/*.svg",
+]
+
+DOI_CHECK_FILES = [
+    "README.md",
+    "CITATION.cff",
+    ".zenodo.json",
+    "docs/VERSION.txt",
+    "docs/citations.html",
+    "docs/condition_facets.html",
+    "reports/release_notes_v1.0.1.md",
+]
+
+EXPECTED_DOI_EXEMPTIONS = {
+    ".zenodo.json",
+}
+
+STALE_DOI_EXEMPTIONS = {
+    "reports/release_notes_v1.0.1.md",
+}
+
+STALE_DOIS = [
+    PREVIOUS_RELEASE_DOI,
 ]
 
 FORBIDDEN_TEXT = [
@@ -101,11 +136,16 @@ FORBIDDEN_FILENAMES = [
 ]
 
 GENERATED_VALIDATION = {
+    PUBLIC_LANGUAGE_AUDIT,
+    PUBLIC_RELEASE_TSV,
+    PUBLIC_RELEASE_JSON,
+    CHECKSUM_MANIFEST,
     "public_language_audit_v1.0.0.tsv",
     "public_release_checks_v1.0.0.tsv",
     "public_release_checks_v1.0.0.json",
     "checksum_manifest_v1.0.0.tsv",
 }
+
 
 def sha256(path: Path) -> str:
     h = hashlib.sha256()
@@ -114,11 +154,43 @@ def sha256(path: Path) -> str:
             h.update(chunk)
     return h.hexdigest()
 
+
 def collect_files() -> list[Path]:
     files = []
     for pattern in SCAN:
         files.extend(ROOT.glob(pattern))
     return sorted({p for p in files if p.is_file()})
+
+
+def add_doi_audit_rows() -> list[dict[str, str]]:
+    rows = []
+
+    for rel in DOI_CHECK_FILES:
+        path = ROOT / rel
+        if not path.exists():
+            continue
+
+        text = path.read_text(encoding="utf-8", errors="replace")
+
+        if rel not in EXPECTED_DOI_EXEMPTIONS and ZENODO_RELEASE_DOI not in text:
+            rows.append({
+                "file": rel,
+                "pattern": "missing_expected_zenodo_release_doi",
+                "status": "REVIEW",
+                "context": ZENODO_RELEASE_DOI,
+            })
+
+        for old in STALE_DOIS:
+            if rel not in STALE_DOI_EXEMPTIONS and old in text:
+                rows.append({
+                    "file": rel,
+                    "pattern": "stale_zenodo_doi",
+                    "status": "REVIEW",
+                    "context": old,
+                })
+
+    return rows
+
 
 def check_local_links() -> list[dict[str, str]]:
     rows = []
@@ -174,6 +246,7 @@ def check_local_links() -> list[dict[str, str]]:
 
     return rows
 
+
 def main() -> int:
     validation = ROOT / "validation"
     validation.mkdir(exist_ok=True)
@@ -217,9 +290,10 @@ def main() -> int:
                     "context": text[max(0, match.start() - 80):match.end() + 160].replace("\n", " "),
                 })
 
+    audit_rows.extend(add_doi_audit_rows())
     audit_rows.extend(check_local_links())
 
-    with (validation / "public_language_audit_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
+    with (validation / PUBLIC_LANGUAGE_AUDIT).open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(
             handle,
             fieldnames=["file", "pattern", "status", "context"],
@@ -237,7 +311,7 @@ def main() -> int:
             "sha256": sha256(path),
         })
 
-    with (validation / "checksum_manifest_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
+    with (validation / CHECKSUM_MANIFEST).open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=["path", "bytes", "sha256"], delimiter="\t")
         writer.writeheader()
         for row in checksum_rows:
@@ -245,31 +319,33 @@ def main() -> int:
 
     checks.append({
         "check": "public_release_audit",
-        "item": "forbidden_terms_filenames_and_local_links",
+        "item": "forbidden_terms_filenames_local_links_and_doi_lock",
         "status": "PASS" if not audit_rows else "FAIL",
         "detail": f"review_hits={len(audit_rows)}",
     })
 
     summary = {
-        "release": "1.0.0",
+        "release": RELEASE,
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
         "passed": all(row["status"] == "PASS" for row in checks),
         "counts": {
             "PASS": sum(row["status"] == "PASS" for row in checks),
             "FAIL": sum(row["status"] == "FAIL" for row in checks),
         },
-        "browser_url": "https://best916116-crypto.github.io/PrimeReplace-Atlas/",
-        "repository_url": "https://github.com/best916116-crypto/PrimeReplace-Atlas",
-        "zenodo_doi": "10.5281/zenodo.20174922",
+        "browser_url": BROWSER_URL,
+        "repository_url": REPOSITORY_URL,
+        "zenodo_doi": ZENODO_RELEASE_DOI,
+        "zenodo_concept_doi": ZENODO_CONCEPT_DOI,
+        "previous_release_doi": PREVIOUS_RELEASE_DOI,
         "public_language_review_hits": len(audit_rows),
     }
 
-    (validation / "public_release_checks_v1.0.0.json").write_text(
-        json.dumps(summary, indent=2),
+    (validation / PUBLIC_RELEASE_JSON).write_text(
+        json.dumps(summary, indent=2) + "\n",
         encoding="utf-8",
     )
 
-    with (validation / "public_release_checks_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
+    with (validation / PUBLIC_RELEASE_TSV).open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=["check", "item", "status", "detail"], delimiter="\t")
         writer.writeheader()
         for row in checks:
@@ -277,6 +353,7 @@ def main() -> int:
 
     print(json.dumps(summary, indent=2))
     return 0 if summary["passed"] else 1
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
