@@ -18,7 +18,7 @@ The atlas does not predict editing efficiency, safety, therapeutic efficacy, or 
 
 ## Workflow schematic
 
-![PrimeReplace Atlas workflow schematic](figures/prime_replace_atlas_workflow_schematic.svg)
+![PrimeReplace Atlas workflow schematic](figures/gitfigure.png)
 
 The schematic summarizes the release logic: public ClinVar/MANE/GENCODE resources are mapped onto transcript units, converted into architecture labels and payload/context caveats, and exposed through browser pages and downloadable release tables. The claim boundary is explicit: PrimeReplace Atlas is a pre-implementation architecture resource, not an editing-efficiency, safety, patient-coverage, therapeutic-efficacy, or modality-recommendation system.
 
