@@ -6,6 +6,10 @@ It is designed to help researchers review human disease genes for large-fragment
 
 The atlas does not predict editing efficiency, safety, clinical efficacy, or patient coverage; it provides a pre-implementation target-architecture map.
 
+**Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
+**Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
+**Zenodo archive:** https://doi.org/10.5281/zenodo.20174922
+
 ---
 
 ## What it does

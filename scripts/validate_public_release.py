@@ -4,10 +4,10 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
-import csv
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import urldefrag
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -27,6 +27,7 @@ REQUIRED = [
     "docs/citations.html",
     "docs/downloads.html",
     "docs/VERSION.txt",
+    "docs/DEPLOYED_AT.txt",
     "docs/data/gene_index_release_1_0_0.json",
     "docs/data/gene_index_release_1_0_0.tsv",
 ]
@@ -40,6 +41,7 @@ SCAN = [
     "docs/*.html",
     "docs/genes/*.html",
     "docs/VERSION.txt",
+    "docs/DEPLOYED_AT.txt",
     "docs/downloads/*.tsv",
     "docs/data/*.json",
     "docs/data/*.tsv",
@@ -109,45 +111,32 @@ def sha256(path: Path) -> str:
 
 def collect_files() -> list[Path]:
     files = []
-    for pat in SCAN:
-        files.extend(ROOT.glob(pat))
+    for pattern in SCAN:
+        files.extend(ROOT.glob(pattern))
     return sorted({p for p in files if p.is_file()})
 
-
-def check_local_links():
+def check_local_links() -> list[dict[str, str]]:
     rows = []
-    import re
-    for html_path in list((ROOT / "docs").glob("*.html")) + list((ROOT / "docs" / "genes").glob("*.html"))[:25]:
+    html_files = sorted(
+        list((ROOT / "docs").glob("*.html")) +
+        list((ROOT / "docs" / "genes").glob("*.html"))
+    )
+
+    href_pattern = re.compile(
+        r'<a\s+[^>]*href=["\']([^"\']*)["\'][^>]*>(.*?)</a>',
+        re.I | re.S,
+    )
+
+    for html_path in html_files:
         text = html_path.read_text(encoding="utf-8", errors="replace")
-        relbase = html_path.parent
-        for href in re.findall(r'href="([^"]*)"', text):
-            if not href or href in {"#", "downloads/"}:
-                rows.append({"file": str(html_path.relative_to(ROOT)), "href": href, "status": "empty_or_broken_links"})
-                continue
-            if href.startswith(("http://", "https://", "mailto:")):
-                continue
-            target = (relbase / href.split("#")[0]).resolve()
-            if href.split("#")[0] and not target.exists():
-                rows.append({"file": str(html_path.relative_to(ROOT)), "href": href, "status": "missing_local_target"})
-    return rows
 
-
-def check_local_links() -> list[dict]:
-    import re
-    from urllib.parse import urldefrag
-    rows = []
-    html_files = sorted(list((ROOT / "docs").glob("*.html")) + list((ROOT / "docs" / "genes").glob("*.html")))
-
-    href_pattern = re.compile(r'<a\s+[^>]*href=["\']([^"\']*)["\'][^>]*>(.*?)</a>', re.I | re.S)
-
-    for html in html_files:
-        text = html.read_text(encoding="utf-8", errors="replace")
         for href, label in href_pattern.findall(text):
+            href = href.strip()
             label_text = re.sub(r"<.*?>", "", label).strip()
 
-            if not href.strip():
+            if not href:
                 rows.append({
-                    "file": str(html.relative_to(ROOT)),
+                    "file": str(html_path.relative_to(ROOT)),
                     "pattern": "empty_href",
                     "status": "REVIEW",
                     "context": href,
@@ -156,7 +145,7 @@ def check_local_links() -> list[dict]:
 
             if not label_text and not href.startswith(("mailto:", "http://", "https://")):
                 rows.append({
-                    "file": str(html.relative_to(ROOT)),
+                    "file": str(html_path.relative_to(ROOT)),
                     "pattern": "empty_link_text",
                     "status": "REVIEW",
                     "context": href,
@@ -169,14 +158,15 @@ def check_local_links() -> list[dict]:
             if not href_no_fragment:
                 continue
 
-            target = (html.parent / href_no_fragment).resolve()
+            target = (html_path.parent / href_no_fragment).resolve()
             if not target.exists():
                 rows.append({
-                    "file": str(html.relative_to(ROOT)),
+                    "file": str(html_path.relative_to(ROOT)),
                     "pattern": "missing_local_link",
                     "status": "REVIEW",
                     "context": href,
                 })
+
     return rows
 
 def main() -> int:
@@ -184,57 +174,62 @@ def main() -> int:
     validation.mkdir(exist_ok=True)
 
     checks = []
+
     for rel in REQUIRED:
-        p = ROOT / rel
+        path = ROOT / rel
         checks.append({
             "check": "required_file",
             "item": rel,
-            "status": "PASS" if p.exists() else "FAIL",
+            "status": "PASS" if path.exists() else "FAIL",
             "detail": rel,
         })
 
     audit_rows = []
 
-    for p in collect_files():
-        if p.name in GENERATED_VALIDATION:
+    for path in collect_files():
+        if path.name in GENERATED_VALIDATION:
             continue
 
-        rel = str(p.relative_to(ROOT))
+        rel = str(path.relative_to(ROOT))
 
-        for pat in FORBIDDEN_FILENAMES:
-            if re.search(pat, rel, flags=re.I):
+        for pattern in FORBIDDEN_FILENAMES:
+            if re.search(pattern, rel, flags=re.I):
                 audit_rows.append({
                     "file": rel,
-                    "pattern": f"filename::{pat}",
+                    "pattern": f"filename::{pattern}",
                     "status": "REVIEW",
                     "context": rel,
                 })
 
-        text = p.read_text(encoding="utf-8", errors="replace")
-        for pat in FORBIDDEN_TEXT:
-            m = re.search(pat, text, flags=re.I)
-            if m:
+        text = path.read_text(encoding="utf-8", errors="replace")
+        for pattern in FORBIDDEN_TEXT:
+            match = re.search(pattern, text, flags=re.I)
+            if match:
                 audit_rows.append({
                     "file": rel,
-                    "pattern": pat,
+                    "pattern": pattern,
                     "status": "REVIEW",
-                    "context": text[max(0, m.start()-80):m.end()+160].replace("\n", " "),
+                    "context": text[max(0, match.start() - 80):match.end() + 160].replace("\n", " "),
                 })
 
     audit_rows.extend(check_local_links())
 
     with (validation / "public_language_audit_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["file", "pattern", "status", "context"], delimiter="\t")
+        writer = csv.DictWriter(
+            handle,
+            fieldnames=["file", "pattern", "status", "context"],
+            delimiter="\t",
+        )
         writer.writeheader()
         for row in audit_rows:
             writer.writerow(row)
 
     checksum_rows = []
-    for p in collect_files():
+    for path in collect_files():
         checksum_rows.append({
-            "path": str(p.relative_to(ROOT)),
-            "bytes": p.stat().st_size,
-            "sha256": sha256(p),
+            "path": str(path.relative_to(ROOT)),
+            "bytes": path.stat().st_size,
+            "sha256": sha256(path),
         })
 
     with (validation / "checksum_manifest_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
@@ -244,33 +239,19 @@ def main() -> int:
             writer.writerow(row)
 
     checks.append({
-        "check": "public_language_audit",
-        "item": "forbidden_terms_and_filenames",
+        "check": "public_release_audit",
+        "item": "forbidden_terms_filenames_and_local_links",
         "status": "PASS" if not audit_rows else "FAIL",
         "detail": f"review_hits={len(audit_rows)}",
     })
 
-    link_rows = check_local_links()
-    checks.append({
-        "check": "local_link_audit",
-        "item": "docs_html_links",
-        "status": "PASS" if not link_rows else "FAIL",
-        "detail": f"link_hits={len(link_rows)}",
-    })
-    if link_rows:
-        with (validation / "local_link_audit_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
-            writer = csv.DictWriter(handle, fieldnames=["file", "href", "status"], delimiter="\t")
-            writer.writeheader()
-            for row in link_rows:
-                writer.writerow(row)
-
     summary = {
         "release": "1.0.0",
         "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-        "passed": all(c["status"] == "PASS" for c in checks),
+        "passed": all(row["status"] == "PASS" for row in checks),
         "counts": {
-            "PASS": sum(c["status"] == "PASS" for c in checks),
-            "FAIL": sum(c["status"] == "FAIL" for c in checks),
+            "PASS": sum(row["status"] == "PASS" for row in checks),
+            "FAIL": sum(row["status"] == "FAIL" for row in checks),
         },
         "browser_url": "https://best916116-crypto.github.io/PrimeReplace-Atlas/",
         "repository_url": "https://github.com/best916116-crypto/PrimeReplace-Atlas",
@@ -278,7 +259,10 @@ def main() -> int:
         "public_language_review_hits": len(audit_rows),
     }
 
-    (validation / "public_release_checks_v1.0.0.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
+    (validation / "public_release_checks_v1.0.0.json").write_text(
+        json.dumps(summary, indent=2),
+        encoding="utf-8",
+    )
 
     with (validation / "public_release_checks_v1.0.0.tsv").open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=["check", "item", "status", "detail"], delimiter="\t")

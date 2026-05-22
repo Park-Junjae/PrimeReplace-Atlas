@@ -1,6 +1,6 @@
 {
   "title": "PrimeReplace Atlas: a transcript-unit architecture database for disease-associated large-fragment genome writing",
-  "description": "PrimeReplace Atlas is a pre-implementation transcript-unit target-architecture database for the large-fragment genome-writing era. It maps disease-associated ClinVar pathogenic/likely pathogenic records onto MANE/GENCODE transcript units and reports record support, transcript-unit type, record-level coverage, payload/context burden, architecture class, and condition-associated record facets. The resource is restricted to record-level target architecture and does not select an editing modality, estimate patient-level prevalence, or model editing outcomes.",
+  "description": "PrimeReplace Atlas is a pre-implementation transcript-unit target-architecture database for the large-fragment genome-writing era. It maps disease-associated ClinVar pathogenic/likely pathogenic records onto MANE/GENCODE transcript units and reports record support, transcript-unit type, record-level coverage, payload/context burden, architecture class, and condition-associated record facets. The resource is restricted to record-level target architecture and does not select an editing modality, estimate patient-level prevalence, or model editing outcomes. Generated atlas tables, browser-downloadable data files, figures, and release materials are licensed under CC BY 4.0; code and static browser source are licensed under MIT as specified in the GitHub repository.",
   "creators": [
     {
       "name": "Junjae Park",

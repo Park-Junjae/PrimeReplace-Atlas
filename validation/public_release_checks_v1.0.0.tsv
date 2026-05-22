@@ -14,7 +14,7 @@ required_file	docs/limitations.html	PASS	docs/limitations.html
 required_file	docs/citations.html	PASS	docs/citations.html
 required_file	docs/downloads.html	PASS	docs/downloads.html
 required_file	docs/VERSION.txt	PASS	docs/VERSION.txt
+required_file	docs/DEPLOYED_AT.txt	PASS	docs/DEPLOYED_AT.txt
 required_file	docs/data/gene_index_release_1_0_0.json	PASS	docs/data/gene_index_release_1_0_0.json
 required_file	docs/data/gene_index_release_1_0_0.tsv	PASS	docs/data/gene_index_release_1_0_0.tsv
-public_language_audit	forbidden_terms_and_filenames	PASS	review_hits=0
-local_link_audit	docs_html_links	PASS	link_hits=0
+public_release_audit	forbidden_terms_filenames_and_local_links	PASS	review_hits=0
