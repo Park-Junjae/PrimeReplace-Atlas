@@ -1,4 +1,5 @@
-PrimeReplace Atlas Browser release 1.0.0
-deployed_utc=2026-05-22T05:15:50Z
+PrimeReplace Atlas Browser release 1.0.1
+deployed_utc=2026-05-22T05:54:54Z
 source=main/docs
 ui_patch=home_kpi_sortable_all_genes_condition_facet_guide
+archive_doi=10.5281/zenodo.20338345
