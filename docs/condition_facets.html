@@ -42,6 +42,39 @@
 This page groups public ClinVar pathogenic/likely pathogenic records by ClinVar condition annotation and connects supported groups to transcript-unit coverage and architecture summaries.
 </p>
 
+
+<section class="panel condition-facet-guide" id="condition-facet-interpretation-guide">
+  <h2>How to use condition facets</h2>
+  <p>
+    Condition facets group ClinVar pathogenic/likely pathogenic records by gene and ClinVar condition annotation,
+    then connect supported groups to transcript-unit coverage and architecture summaries.
+  </p>
+
+  <div class="condition-guide-grid">
+    <div class="condition-guide-card">
+      <h3>1. Record support</h3>
+      <p>Start with the gene-condition record count. Sparse groups should be read cautiously.</p>
+    </div>
+    <div class="condition-guide-card">
+      <h3>2. Architecture class</h3>
+      <p>Read whether the condition group is local, boundary-CDS-associated, donor/payload-burdened, or mechanism-complex.</p>
+    </div>
+    <div class="condition-guide-card">
+      <h3>3. Unit coverage</h3>
+      <p>Use condition-unit rows to see which transcript units cover the condition-associated records.</p>
+    </div>
+    <div class="condition-guide-card">
+      <h3>4. Payload/context caveat</h3>
+      <p>Interpret high record-level coverage together with payload size, boundary context, and mechanism caveats.</p>
+    </div>
+  </div>
+
+  <p class="note">
+    In this page, “recovered” means that transcript-unit coverage was recovered for a supported condition-associated record group in the current all-mapped release.
+  </p>
+</section>
+
+
 <h2>Recovered condition-facet scale</h2>
 <table class="compact-table">
 <tbody>

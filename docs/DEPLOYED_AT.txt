@@ -1,3 +1,4 @@
 PrimeReplace Atlas Browser release 1.0.0
-deployed_utc=2026-05-22T01:36:09Z
+deployed_utc=2026-05-22T05:15:50Z
 source=main/docs
+ui_patch=home_kpi_sortable_all_genes_condition_facet_guide

@@ -22,3 +22,104 @@ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(-
 .unit-schematic{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;white-space:pre-wrap}
 .footer{border-top:1px solid var(--line);padding:18px 28px;color:var(--muted);font-size:13px;background:#fff}
 @media(max-width:700px){.topnav{display:block}.links{margin-top:8px}.result-row{grid-template-columns:1fr}.container{padding:22px 14px}}
+
+/* PrimeReplace release UI patch: KPI cards, sortable tables, schematic slot, condition guide */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin: 18px 0 24px;
+}
+
+.kpi {
+  border: 1px solid #d7dee8;
+  border-radius: 12px;
+  background: #fff;
+  padding: 16px 18px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.kpi strong {
+  display: block;
+  font-size: 1.55rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+}
+
+.kpi span {
+  display: block;
+  color: #475569;
+  line-height: 1.35;
+}
+
+.table-help {
+  color: #475569;
+  font-size: 0.95rem;
+  margin: 0.25rem 0 1rem;
+}
+
+.sortable-table th {
+  cursor: pointer;
+  user-select: none;
+}
+
+.sort-header {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font: inherit;
+  font-weight: 700;
+  padding: 0;
+  text-align: left;
+  width: 100%;
+}
+
+.sort-indicator {
+  color: #64748b;
+  font-size: 0.85em;
+  min-width: 1em;
+}
+
+.schematic-slot[hidden] {
+  display: none !important;
+}
+
+.schematic-slot img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #d7dee8;
+  border-radius: 12px;
+  background: #fff;
+  margin-top: 0.75rem;
+}
+
+.condition-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 1rem;
+}
+
+.condition-guide-card {
+  border: 1px solid #d7dee8;
+  border-radius: 10px;
+  background: #fff;
+  padding: 13px 15px;
+}
+
+.condition-guide-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.condition-guide-card p {
+  margin: 0;
+  color: #475569;
+}

@@ -31,6 +31,25 @@
 <p>The atlas supports pre-implementation target-architecture review for large-fragment genome-writing hypotheses. It reports record support, transcript-unit type, record-level coverage, payload/context burden, architecture labels, and condition-associated record facets.</p>
 </section>
 
+
+<section class="panel schematic-slot" id="home-schematic-slot" hidden>
+  <h2>Atlas workflow schematic</h2>
+  <p>Overview schematic for the PrimeReplace Atlas workflow.</p>
+  <img id="home-schematic-image" alt="PrimeReplace Atlas workflow schematic">
+</section>
+
+<script>
+(function() {
+  const slot = document.getElementById('home-schematic-slot');
+  const img = document.getElementById('home-schematic-image');
+  if (!slot || !img) return;
+  img.addEventListener('load', function() { slot.hidden = false; });
+  img.addEventListener('error', function() { slot.hidden = true; });
+  img.src = 'assets/prime_replace_atlas_workflow_schematic.svg';
+})();
+</script>
+
+
 <section class="kpi-grid">
   <div class="kpi"><strong>5,738</strong><span>all-mapped genes</span></div>
   <div class="kpi"><strong>437,301</strong><span>transcript-unit opportunity rows</span></div>
