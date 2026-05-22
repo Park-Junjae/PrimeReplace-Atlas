@@ -8,7 +8,7 @@ The atlas does not predict editing efficiency, safety, clinical efficacy, or pat
 
 **Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
 **Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
-**Zenodo archive:** https://doi.org/10.5281/zenodo.20174922
+**Zenodo archive:** https://doi.org/10.5281/zenodo.20338345
 
 ---
 
@@ -230,7 +230,7 @@ validation/
 
 If you use PrimeReplace Atlas in your work, please cite the archived release:
 
-> Park J, Cho SI. PrimeReplace Atlas: a transcript-unit architecture database for disease-associated large-fragment genome writing. Zenodo. https://doi.org/10.5281/zenodo.20174922
+> Park J, Cho SI. PrimeReplace Atlas: a transcript-unit architecture database for disease-associated large-fragment genome writing. Zenodo. https://doi.org/10.5281/zenodo.20338345
 
 A manuscript describing the atlas is in preparation. Until the manuscript is available, please cite the Zenodo DOI for the release used in your analysis.
 
