@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use PrimeReplace Atlas, please cite the Zenodo record and repository."
+message: "If you use PrimeReplace Atlas, please cite the archived Zenodo release corresponding to the version used in your analysis."
 title: "PrimeReplace Atlas: a transcript-unit architecture database for disease-associated large-fragment genome writing"
 version: "1.0.1"
 doi: "10.5281/zenodo.20338345"
