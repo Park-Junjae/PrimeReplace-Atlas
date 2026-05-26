@@ -1,0 +1,13 @@
+archive_path	required	license	purpose	note
+README_ZENODO.md	yes	CC-BY-4.0	Top-level release description	Must include GitHub tag, release commit SHA, DOI, browser URL, and claim boundary
+MANIFEST_v1.0.2.tsv	yes	CC-BY-4.0	Top-level file inventory	Include filename, bytes, sha256, license, and description
+SHA256SUMS_v1.0.2.tsv	yes	CC-BY-4.0	Machine-readable checksums	Use header row and sha256 algorithm label
+DATA_DICTIONARY_v1.0.2.md	yes	CC-BY-4.0	Field-level documentation	Can state schema unchanged if applicable, but filename should match release
+TABLE_INVENTORY_v1.0.2.tsv	yes	CC-BY-4.0	Public table row/column/hash inventory	Use values from validation/release_table_checks_v1.0.2.tsv
+PROVENANCE_LOCK_v1.0.2.tsv	yes	CC-BY-4.0	Upstream source file lock	Include ClinVar, MANE, GENCODE, genome-build URLs and checksums
+VALIDATION_SUMMARY_v1.0.2.md	yes	CC-BY-4.0	Reviewer-facing validation summary	Include row counts, schemas, hashes, smoke tests, claim audit
+LICENSE_MANIFEST.tsv	yes	CC-BY-4.0	Mixed-license file-level manifest	Clarify MIT code and CC-BY-4.0 generated data/docs
+PrimeReplace_Atlas_release_1.0.2_repository_snapshot.tar.gz	yes	mixed	Repository snapshot	Should contain no stale v1.0.0 DOI/version markers except explicitly labeled provenance notes
+PrimeReplace_Atlas_release_1.0.2_browser_static.tar.gz	yes	mixed	Static browser archive	Browser pages should show release 1.0.2 and current DOI
+PrimeReplace_Atlas_release_1.0.2_public_tables.tar.gz	yes	CC-BY-4.0	Public downloadable tables	Include docs/downloads and data/small_tables as appropriate
+PrimeReplace_Atlas_release_1.0.2_validation_reports.tar.gz	yes	CC-BY-4.0	Validation outputs	Include public release checks, language audit, table checks, and validation summary
