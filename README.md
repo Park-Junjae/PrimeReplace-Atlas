@@ -14,7 +14,10 @@ Important interpretation boundary: a record in this release means a filtered pub
 **Current release:** v1.0.1, 2026-05-22  
 **Release notes:** [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md)  
 **Data dictionary:** [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md)  
-**Validation summary:** [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json)
+**Validation summary:** [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json)  
+**Reviewer validation report:** [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md)  
+**Release manifest:** [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv)  
+**Maintenance policy:** [MAINTENANCE.md](MAINTENANCE.md)
 
 ---
 
@@ -185,6 +188,10 @@ The release includes public validation artifacts so users can inspect the files,
 | [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Current machine-readable v1.0.1 release check summary |
 | [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Current tabular v1.0.1 release check summary |
 | [validation/public_language_audit_v1.0.1.tsv](validation/public_language_audit_v1.0.1.tsv) | Current v1.0.1 public-language, local-link, and DOI-lock audit |
+| [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md) | Reviewer-facing table, checksum, and example-gene validation summary |
+| [validation/release_table_checks_v1.0.1.tsv](validation/release_table_checks_v1.0.1.tsv) | Row counts, column counts, file sizes, and SHA256 values for public TSV downloads |
+| [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv) | DOI, repository, browser, branch, and Zenodo archive checksum manifest |
+| [reports/provenance_lock_v1.0.1.tsv](reports/provenance_lock_v1.0.1.tsv) | Current provenance status table and remaining upstream-lock gaps |
 | [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Baseline public table inventory retained in v1.0.1 |
 | [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Baseline field-level data dictionary retained in v1.0.1 |
 
@@ -199,6 +206,8 @@ PrimeReplace Atlas contains public source-derived records and derived transcript
 The public browser is intended to be maintained at its current URL for at least five years, while immutable release snapshots are archived through Zenodo DOI-versioned records. Future releases should remain versioned through GitHub and Zenodo when the upstream ClinVar/MANE/GENCODE resource stack, data schema, browser, or claim-boundary audit changes.
 
 Planned maintenance should prioritize upstream-version provenance, schema-stable downloads, and DOI-versioned release notes. Major changes to ClinVar, MANE, GENCODE, mapping logic, condition-facet grouping, architecture labels, or claim-boundary checks should trigger a new versioned release rather than silently changing the public browser only.
+
+See [MAINTENANCE.md](MAINTENANCE.md) for the public availability, versioning, link-check, and issue-response policy.
 
 ---
 
@@ -235,6 +244,8 @@ The browser provides source tables and validation-linked summaries, including:
 - `condition_facet_representative_examples_v1.tsv`
 
 Large archival payloads, validation manifests, checksums, and release bundles are available through the Zenodo archive. The GitHub repository is the current live source state; Zenodo records are immutable versioned archives and may preserve earlier baseline filenames for provenance.
+
+Release metadata and reviewer-facing checks are available in [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv), [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md), and [validation/release_table_checks_v1.0.1.tsv](validation/release_table_checks_v1.0.1.tsv).
 
 ---
 
@@ -313,6 +324,8 @@ This repository uses separate licenses for software and generated data:
 - **Generated atlas tables, figures, browser-downloadable data files, and archived release materials:** Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE-DATA.md`.
 
 ClinVar, MANE, GENCODE, and other third-party public resources are not relicensed by this repository and remain subject to their original provider terms.
+
+File-level license expectations are summarized in [LICENSE_MANIFEST.tsv](LICENSE_MANIFEST.tsv).
 
 ---
 
