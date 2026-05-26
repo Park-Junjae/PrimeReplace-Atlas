@@ -1,10 +1,12 @@
 # PrimeReplace Atlas
 
-PrimeReplace Atlas maps ClinVar pathogenic/likely pathogenic variants onto MANE/GENCODE transcript structures to show how disease-associated variant burden is distributed across exons, exon blocks, and coding-payload units.
+PrimeReplace Atlas maps ClinVar pathogenic/likely pathogenic variant records onto MANE/GENCODE transcript structures to show how disease-associated record burden is distributed across exons, exon blocks, and coding-payload units.
 
 It provides a pre-implementation architecture layer for evaluating how public pathogenic variant records are distributed across transcript units relevant to large-fragment genome-writing hypotheses.
 
 The atlas does not predict editing efficiency, safety, therapeutic efficacy, or patient coverage; it provides a pre-implementation target-architecture map.
+
+Important interpretation boundary: a record in this release means a filtered public ClinVar VCF-derived P/LP record or a derived gene-mapped row. Record support and record-level coverage are not patient counts, allele frequencies, carrier frequencies, prevalence estimates, or therapeutic coverage denominators. Condition-associated facets group records by ClinVar condition annotations; they are intended for disease-facing architecture review, not disease prevalence or clinical actionability estimates.
 
 **Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
 **Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
@@ -12,7 +14,8 @@ The atlas does not predict editing efficiency, safety, therapeutic efficacy, or 
 **Current release:** v1.0.1, 2026-05-22  
 **Release notes:** [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md)  
 **Data dictionary:** [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md)  
-**Validation summary:** [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json)
+**Validation report:** [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md)  
+**Maintenance policy:** [MAINTENANCE.md](MAINTENANCE.md)
 
 ---
 
@@ -26,7 +29,7 @@ The schematic summarizes the release logic: public ClinVar/MANE/GENCODE resource
 
 ## What it does
 
-PrimeReplace Atlas converts public disease-associated variant records into transcript-level architecture summaries.
+PrimeReplace Atlas converts public disease-associated ClinVar variant records into transcript-level architecture summaries.
 
 In practical terms, the atlas helps answer whether ClinVar P/LP records for a gene are:
 
@@ -54,7 +57,7 @@ PrimeReplace Atlas does not replace ClinVar, MANE, GENCODE, genome browsers, or 
 
 Most public variant resources answer what variants or annotations exist for a gene. PrimeReplace Atlas asks how disease-associated ClinVar P/LP records are organized relative to replacement-scale transcript units, and whether apparent record coverage is local, boundary-driven, payload-burdened, sparse, tumor-predisposition-associated, or mechanism-complex.
 
-That derived architecture layer is the main novelty: it makes gene- and condition-level pathogenic-record organization reviewable before any experimental implementation, editing modality choice, construct design, or guide design.
+That derived architecture layer is the main novelty: it makes gene- and condition-level pathogenic-record organization reviewable before experimental implementation, editing modality choice, construct design, or guide design. The database should be read as a structured record-architecture resource, not as a target-discovery, gene-ranking, or therapeutic-prioritization system.
 
 ---
 
@@ -77,7 +80,7 @@ Start here:
 
 https://best916116-crypto.github.io/PrimeReplace-Atlas/
 
-The browser is freely available without login, registration, or password protection. It is a static public site, so the same release can be reviewed through GitHub Pages, the GitHub repository, or the archived Zenodo bundles.
+The browser is freely available without login, registration, or password protection. It is a static public site; the current browser and source state can be reviewed through GitHub Pages and the GitHub repository, while immutable release bundles are versioned through Zenodo DOI records.
 
 Suggested first-use workflow:
 
@@ -97,12 +100,12 @@ PrimeReplace Atlas reports several independent interpretation axes.
 
 | Axis | Meaning |
 |---|---|
-| Record support | Number of ClinVar P/LP records available for a gene or condition-associated record group |
+| Record support | Number of public ClinVar P/LP records available for a gene or condition-associated record group; not a patient or allele count |
 | Transcript-unit type | Single exon, adjacent exon block, or coding-payload / boundary-driven CDS unit |
-| Record-level coverage | Fraction of ClinVar records covered by a transcript unit |
+| Record-level coverage | Fraction of ClinVar records covered by a transcript unit; not patient coverage, prevalence, or therapeutic reach |
 | Payload/context burden | Donor span, coding-payload burden, boundary context, or related caveat |
 | Architecture label | Public-facing summary of how the pathogenic-record burden is organized |
-| Condition facet | ClinVar condition-associated record group, where available |
+| Condition facet | ClinVar condition-associated record group, where available; not a disease-prevalence or patient-stratification estimate |
 
 The atlas deliberately keeps these axes separate. It does not reduce them to a single suitability score.
 
@@ -181,6 +184,9 @@ The release includes public validation artifacts so users can inspect the files,
 | [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json) | Current machine-readable v1.0.1 release check summary |
 | [validation/public_release_checks_v1.0.1.tsv](validation/public_release_checks_v1.0.1.tsv) | Current tabular v1.0.1 release check summary |
 | [validation/public_language_audit_v1.0.1.tsv](validation/public_language_audit_v1.0.1.tsv) | Current v1.0.1 public-language, local-link, and DOI-lock audit |
+| [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md) | Reviewer-facing table, checksum, and example-gene validation summary |
+| [validation/release_table_checks_v1.0.1.tsv](validation/release_table_checks_v1.0.1.tsv) | Row counts, column counts, file sizes, and SHA256 values for public TSV downloads |
+| [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv) | DOI, repository, browser, branch, and Zenodo archive checksum manifest |
 | [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Baseline public table inventory retained in v1.0.1 |
 | [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Baseline field-level data dictionary retained in v1.0.1 |
 
@@ -193,6 +199,10 @@ The validator also writes `validation/checksum_manifest_v1.0.1.tsv` during local
 PrimeReplace Atlas contains public source-derived records and derived transcript-architecture summaries. It does not contain user-submitted data, protected individual-level human subject data, or private clinical records.
 
 The public browser is intended to be maintained at its current URL for at least five years, while immutable release snapshots are archived through Zenodo DOI-versioned records. Future releases should remain versioned through GitHub and Zenodo when the upstream ClinVar/MANE/GENCODE resource stack, data schema, browser, or claim-boundary audit changes.
+
+Planned maintenance should prioritize upstream-version provenance, schema-stable downloads, and DOI-versioned release notes. Major changes to ClinVar, MANE, GENCODE, mapping logic, condition-facet grouping, architecture labels, or claim-boundary checks should trigger a new versioned release rather than silently changing the public browser only.
+
+See [MAINTENANCE.md](MAINTENANCE.md) for the public availability, versioning, link-check, and issue-response policy.
 
 ---
 
@@ -228,7 +238,9 @@ The browser provides source tables and validation-linked summaries, including:
 - `condition_architecture_class_summary_recovered_v1.tsv`
 - `condition_facet_representative_examples_v1.tsv`
 
-Large archival payloads, validation manifests, checksums, and release bundles are available through the Zenodo archive.
+Large archival payloads, validation manifests, checksums, and release bundles are available through the Zenodo archive. The GitHub repository is the current live source state; Zenodo records are immutable versioned archives and may preserve earlier baseline filenames for provenance.
+
+Release metadata and reviewer-facing checks are available in [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv), [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md), and [validation/release_table_checks_v1.0.1.tsv](validation/release_table_checks_v1.0.1.tsv).
 
 ---
 
@@ -307,6 +319,8 @@ This repository uses separate licenses for software and generated data:
 - **Generated atlas tables, figures, browser-downloadable data files, and archived release materials:** Creative Commons Attribution 4.0 International (CC BY 4.0). See `LICENSE-DATA.md`.
 
 ClinVar, MANE, GENCODE, and other third-party public resources are not relicensed by this repository and remain subject to their original provider terms.
+
+File-level license expectations are summarized in [LICENSE_MANIFEST.tsv](LICENSE_MANIFEST.tsv).
 
 ---
 
