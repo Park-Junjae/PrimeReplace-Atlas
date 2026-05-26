@@ -1,0 +1,9 @@
+layer	resource	declared_version_or_build	exact_source_file	checksum_or_accession	status	note
+genome_build	GRCh38 / GRCh38.p14	GRCh38.p14	not recorded in current public archive	not recorded in current public archive	declared_not_locked	Add exact FASTA/assembly accession and checksum before manuscript submission
+transcript_anchor	MANE Select	MANE Select	not recorded in current public archive	not recorded in current public archive	declared_not_locked	Add MANE release number, file URL, and checksum before manuscript submission
+transcript_structure	GENCODE	v49	not recorded in current public archive	not recorded in current public archive	declared_not_locked	Add GENCODE v49 GTF/GFF3 filename, URL, and checksum before manuscript submission
+variant_records	ClinVar GRCh38 P/LP VCF	ClinVar GRCh38 pathogenic/likely pathogenic VCF	not recorded in current public archive	not recorded in current public archive	declared_not_locked	Add ClinVar release date, VCF filename, URL, and checksum before manuscript submission
+repository	GitHub main observed during review	c461864bb9402a4a2e8ca796c24959073b5e17cc	https://github.com/best916116-crypto/PrimeReplace-Atlas	commit SHA observed 2026-05-26	observed	Create a v1.0.1 or v1.0.2 immutable tag/release for manuscript submission
+zenodo_release	Zenodo DOI release	10.5281/zenodo.20338345	https://zenodo.org/records/20338345	see reports/release_manifest_v1.0.1.tsv	locked_by_doi	Current DOI-bearing release
+browser	GitHub Pages browser	v1.0.1 public browser	https://best916116-crypto.github.io/PrimeReplace-Atlas/	not applicable	public_url_observed	Browser is static and freely available without login
+public_tables	Browser-downloadable public TSV tables	v1.0.1 release surface	docs/downloads/*.tsv	see validation/release_table_checks_v1.0.1.tsv	checked	Row counts, column counts, and SHA256 values recorded
