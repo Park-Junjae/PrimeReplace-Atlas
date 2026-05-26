@@ -1,0 +1,20 @@
+path_pattern	license	note
+README.md	CC-BY-4.0	Documentation for the data resource and release
+CITATION.cff	CC-BY-4.0	Citation metadata
+.zenodo.json	CC-BY-4.0	Zenodo metadata for the data/resource release
+LICENSE	MIT	Software license text
+LICENSE-DATA.md	CC-BY-4.0	Generated atlas data and release-material license text
+LICENSE_MANIFEST.tsv	CC-BY-4.0	File-level license manifest
+data/**	CC-BY-4.0	Generated atlas tables and compact release tables
+docs/downloads/**	CC-BY-4.0	Browser-downloadable generated tables
+docs/data/**	CC-BY-4.0	Generated browser index data
+docs/genes/**	CC-BY-4.0	Generated gene pages derived from public source records
+docs/*.html	CC-BY-4.0	Static browser documentation and generated resource pages
+docs/assets/style.css	MIT	Static browser source styling
+docs/assets/browser.js	MIT	Static browser source script
+docs/assets/*.svg	CC-BY-4.0	Generated/release figure assets unless separately attributed
+figures/**	CC-BY-4.0	Generated atlas figures and release graphics
+reports/**	CC-BY-4.0	Release documentation, provenance, and reviewer-facing reports
+validation/**	CC-BY-4.0	Generated validation outputs and release checks
+scripts/**	MIT	Utility scripts and release-validation code
+third_party_source_resources	provider_terms	ClinVar, MANE, GENCODE, and other third-party public resources remain under their original provider terms and are not relicensed by this repository
