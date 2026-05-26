@@ -1,0 +1,19 @@
+key	value	note
+release	1.0.1	Current DOI-bearing public release
+release_date	2026-05-22	Zenodo and repository citation date
+review_manifest_date	2026-05-26	Manifest generated during NAR-readiness review
+browser_url	https://best916116-crypto.github.io/PrimeReplace-Atlas/	Public static browser, no login required
+repository_url	https://github.com/best916116-crypto/PrimeReplace-Atlas	Live source repository
+zenodo_release_doi	10.5281/zenodo.20338345	Current v1.0.1 release DOI
+zenodo_concept_doi	10.5281/zenodo.20174921	Persistent release-series DOI
+previous_release_doi	10.5281/zenodo.20174922	Previous v1.0.0 release DOI
+github_main_commit_observed_2026_05_26	c461864bb9402a4a2e8ca796c24959073b5e17cc	Main branch commit observed during review
+github_hardening_branch	codex/nar-readme-hardening	Reviewer-facing documentation hardening branch
+github_hardening_commit_initial	6e0f4892466fbd46e2185e2a75cafdb14bea95f0	README interpretation-boundary hardening commit
+github_v1_0_1_tag	not_available_in_current_repository	Recommended before manuscript submission
+PrimeReplace_Atlas_release_1.0.1_browser_static.tar.gz_sha256	3252bcab32e326055d6dd12c17e3cfc74fb96c36727bc481e4e4ae68727fa877	Zenodo archive file checksum
+PrimeReplace_Atlas_release_1.0.1_public_tables.tar.gz_sha256	413c5abd4ef85c4780a1b0ddc615ab92ae1a9c201dd6e76873db97d82e56bd33	Zenodo archive file checksum
+PrimeReplace_Atlas_release_1.0.1_repository_snapshot.tar.gz_sha256	7995d2fe4a7270881369cf5f20f75c831f80d16ce0b34c7ecb25f97edbee8306	Zenodo archive file checksum
+PrimeReplace_Atlas_release_1.0.1_validation_reports.tar.gz_sha256	33c2d149a185cf4ae7ad1ee434530e4e8469925158a89bc44dacb7152efe0b05	Zenodo archive file checksum
+README_ZENODO.md_sha256	09b24f2c3b5be7f5b262c2f7dd2dbcd56dc13b68ccef78b4c14b68fb9d1b3bc8	Zenodo archive file checksum
+PrimeReplace_Atlas_release_1.0.1_checksums.tsv_sha256	bb56d37773601388785fbbe31f4f76ac674b14f2a0148fb9c4444b60cbb0120d	Checksum manifest file checksum
