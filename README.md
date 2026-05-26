@@ -13,12 +13,8 @@ Important interpretation boundary: a record in this release means a filtered pub
 **Zenodo archive:** https://doi.org/10.5281/zenodo.20338345  
 **Current release:** v1.0.1, 2026-05-22  
 **Release notes:** [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md)  
-**Data dictionary:** [reports/data_dictionary_v1.0.1.md](reports/data_dictionary_v1.0.1.md)  
-**Validation summary:** [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json)  
-**Reviewer validation report:** [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md)  
-**Release manifest:** [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv)  
-**Input lock:** [reproducibility/inputs.lock.tsv](reproducibility/inputs.lock.tsv)  
-**Reproducibility runbook:** [reproducibility/RUNBOOK.md](reproducibility/RUNBOOK.md)  
+**Data dictionary:** [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md)  
+**Validation report:** [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md)  
 **Maintenance policy:** [MAINTENANCE.md](MAINTENANCE.md)
 
 ---
@@ -177,8 +173,6 @@ PrimeReplace Atlas uses Zenodo DOI-versioned releases.
 
 The current authoritative public release checks are the v1.0.1 files. v1.0.0-named dictionary and inventory files are retained as baseline static-browser payload and prior-release provenance artifacts. Previous release DOI details are recorded in [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md).
 
-Note for archived bundles: v1.0.1 is the current DOI-bearing release, but some archived browser/table payloads retain v1.0.0 filenames because the biological table baseline was not changed in the citation/metadata alignment release. When DOI or validation state is in question, use the GitHub `main` branch and `validation/public_release_checks_v1.0.1.*` files as the current public source of truth.
-
 ---
 
 ## Validation and reproducibility
@@ -193,17 +187,10 @@ The release includes public validation artifacts so users can inspect the files,
 | [validation/release_validation_report_v1.0.1.md](validation/release_validation_report_v1.0.1.md) | Reviewer-facing table, checksum, and example-gene validation summary |
 | [validation/release_table_checks_v1.0.1.tsv](validation/release_table_checks_v1.0.1.tsv) | Row counts, column counts, file sizes, and SHA256 values for public TSV downloads |
 | [reports/release_manifest_v1.0.1.tsv](reports/release_manifest_v1.0.1.tsv) | DOI, repository, browser, branch, and Zenodo archive checksum manifest |
-| [reports/provenance_lock_v1.0.1.tsv](reports/provenance_lock_v1.0.1.tsv) | Current provenance status table and remaining upstream-lock gaps |
-| [reproducibility/inputs.lock.tsv](reproducibility/inputs.lock.tsv) | Official upstream source-file observations and checksum-lock status |
-| [reproducibility/RUNBOOK.md](reproducibility/RUNBOOK.md) | Reproducibility workflow, acceptance gates, and remaining raw-input-to-browser tasks |
-| [reports/table_inventory_v1.0.1.tsv](reports/table_inventory_v1.0.1.tsv) | v1.0.1 public table inventory alias with rows, columns, and SHA256 values |
-| [reports/data_dictionary_v1.0.1.md](reports/data_dictionary_v1.0.1.md) | v1.0.1 data dictionary alias and interpretation-boundary note |
 | [reports/table_inventory_v1.0.0.tsv](reports/table_inventory_v1.0.0.tsv) | Baseline public table inventory retained in v1.0.1 |
 | [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md) | Baseline field-level data dictionary retained in v1.0.1 |
 
 The validator also writes `validation/checksum_manifest_v1.0.1.tsv` during local release checks. Full checksum manifests, larger validation bundles, and archival payloads are preserved through the Zenodo archive.
-
-For the next NAR-facing archive, see [reports/v1.0.2_release_preparation_checklist.md](reports/v1.0.2_release_preparation_checklist.md) and [reports/zenodo_manifest_v1.0.2_draft.tsv](reports/zenodo_manifest_v1.0.2_draft.tsv).
 
 ---
 
