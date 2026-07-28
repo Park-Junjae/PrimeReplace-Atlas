@@ -6,12 +6,12 @@ It provides a pre-implementation architecture layer for evaluating how public pa
 
 The atlas does not predict editing efficiency, safety, therapeutic efficacy, or patient coverage; it provides a pre-implementation target-architecture map.
 
-**Browser:** https://best916116-crypto.github.io/PrimeReplace-Atlas/  
-**Repository:** https://github.com/best916116-crypto/PrimeReplace-Atlas  
-**Zenodo archive:** https://doi.org/10.5281/zenodo.20338345  
-**Current release:** v1.0.1, 2026-05-22  
-**Release notes:** [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md)  
-**Data dictionary:** [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md)  
+**Browser:** https://park-junjae.github.io/PrimeReplace-Atlas/<br>
+**Repository:** https://github.com/Park-Junjae/PrimeReplace-Atlas<br>
+**Zenodo archive:** https://doi.org/10.5281/zenodo.20338345<br>
+**Current release:** v1.0.1, 2026-05-22<br>
+**Release notes:** [reports/release_notes_v1.0.1.md](reports/release_notes_v1.0.1.md)<br>
+**Data dictionary:** [reports/data_dictionary_v1.0.0.md](reports/data_dictionary_v1.0.0.md)<br>
 **Validation summary:** [validation/public_release_checks_v1.0.1.json](validation/public_release_checks_v1.0.1.json)
 
 ---
@@ -75,7 +75,7 @@ Use PrimeReplace Atlas to ask questions such as:
 
 Start here:
 
-https://best916116-crypto.github.io/PrimeReplace-Atlas/
+https://park-junjae.github.io/PrimeReplace-Atlas/
 
 The browser is freely available without login, registration, or password protection. It is a static public site, so the same release can be reviewed through GitHub Pages, the GitHub repository, or the archived Zenodo bundles.
 
@@ -252,7 +252,7 @@ ClinVar, MANE, GENCODE, and other third-party public resources remain subject to
 The browser is a static site and can also be opened locally.
 
 ```bash
-git clone https://github.com/best916116-crypto/PrimeReplace-Atlas.git
+git clone https://github.com/Park-Junjae/PrimeReplace-Atlas.git
 cd PrimeReplace-Atlas
 python -m http.server 8000 --directory docs
 ```
@@ -312,9 +312,9 @@ ClinVar, MANE, GENCODE, and other third-party public resources are not relicense
 
 ## Contact
 
-For public questions, bug reports, or feature requests, please use [GitHub Issues](https://github.com/best916116-crypto/PrimeReplace-Atlas/issues).
+For public questions, bug reports, or feature requests, please use [GitHub Issues](https://github.com/Park-Junjae/PrimeReplace-Atlas/issues).
 
 For release correspondence, contact the release maintainer:
 
 Junjae Park  
-[best9161@korea.ac.kr](mailto:best9161@korea.ac.kr)
+[best916116@gmail.com](mailto:best916116@gmail.com)

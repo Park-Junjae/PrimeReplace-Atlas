@@ -4,8 +4,8 @@ Release date: 2026-05-22
 
 Zenodo release DOI: https://doi.org/10.5281/zenodo.20338345
 Zenodo concept DOI: https://doi.org/10.5281/zenodo.20174921
-Repository: https://github.com/best916116-crypto/PrimeReplace-Atlas
-Browser: https://best916116-crypto.github.io/PrimeReplace-Atlas/
+Repository: https://github.com/Park-Junjae/PrimeReplace-Atlas
+Browser: https://park-junjae.github.io/PrimeReplace-Atlas/
 
 ## Scope
 

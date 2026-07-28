@@ -3,7 +3,7 @@ message: "If you use PrimeReplace Atlas, please cite the archived Zenodo release
 title: "PrimeReplace Atlas: a transcript-unit architecture database for disease-associated large-fragment genome writing"
 version: "1.0.1"
 doi: "10.5281/zenodo.20338345"
-url: "https://github.com/best916116-crypto/PrimeReplace-Atlas"
+url: "https://github.com/Park-Junjae/PrimeReplace-Atlas"
 date-released: "2026-05-22"
 authors:
   - family-names: "Park"
