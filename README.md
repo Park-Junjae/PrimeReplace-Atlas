@@ -317,4 +317,4 @@ For public questions, bug reports, or feature requests, please use [GitHub Issue
 For release correspondence, contact the release maintainer:
 
 Junjae Park  
-[best9161@korea.ac.kr](mailto:best9161@korea.ac.kr)
+[best916116@gmail.com](mailto:best916116@gmail.com)
