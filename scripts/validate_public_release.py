@@ -21,8 +21,8 @@ PUBLIC_RELEASE_JSON = f"public_release_checks_v{RELEASE}.json"
 PUBLIC_RELEASE_TSV = f"public_release_checks_v{RELEASE}.tsv"
 CHECKSUM_MANIFEST = f"checksum_manifest_v{RELEASE}.tsv"
 
-BROWSER_URL = "https://best916116-crypto.github.io/PrimeReplace-Atlas/"
-REPOSITORY_URL = "https://github.com/best916116-crypto/PrimeReplace-Atlas"
+BROWSER_URL = "https://park-junjae.github.io/PrimeReplace-Atlas/"
+REPOSITORY_URL = "https://github.com/Park-Junjae/PrimeReplace-Atlas"
 
 REQUIRED = [
     "README.md",
